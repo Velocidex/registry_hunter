@@ -139,6 +139,14 @@ func (self *RECmdConverter) ParseYaml(data, path string) error {
 		// This is not always specified
 		if key.ValueName != "" {
 			rule.Glob += "\\" + escapeQuotes(filterValue(key.ValueName))
+		} else if !key.Recursive && key.Filter == "" {
+			// No ValueName means all values of the key. A trailing
+			// wildcard also keeps the values of the parent key.
+			if strings.HasSuffix(rule.Glob, "\\*") {
+				rule.Glob = strings.TrimSuffix(rule.Glob, "*") + "{*,*\\*}"
+			} else {
+				rule.Glob += "\\*"
+			}
 		}
 
 		rule.Glob = strings.TrimPrefix(rule.Glob, "\\")

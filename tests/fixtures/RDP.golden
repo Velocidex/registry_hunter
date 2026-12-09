@@ -85,5 +85,19 @@
         }
       ]
     }
+  },
+  {
+    "Description": "Terminal Server WinStations RDP-Tcp",
+    "Category": "ASEP",
+    "OSPath": "HKEY_LOCAL_MACHINE\\System\\ControlSet001\\Control\\Terminal Server\\WinStations\\RDP-Tcp\\TSMMRemotingAllowedApps\\ehshell.exe",
+    "Mtime": "2021-05-08T08:20:41Z",
+    "Details": 2
+  },
+  {
+    "Description": "Terminal Server WinStations RDP-Tcp",
+    "Category": "ASEP",
+    "OSPath": "HKEY_LOCAL_MACHINE\\System\\ControlSet002\\Control\\Terminal Server\\WinStations\\RDP-Tcp\\TSMMRemotingAllowedApps\\ehshell.exe",
+    "Mtime": "2021-05-08T08:20:41Z",
+    "Details": 2
   }
 ]

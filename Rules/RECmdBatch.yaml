@@ -392,7 +392,7 @@ Rules:
   Category: Devices
   Author: Andrew Rathbun
   Comment: Displays a list of SCSI devices connected to this system
-  Glob: ControlSet*\Enum\SCSI
+  Glob: ControlSet*\Enum\SCSI\*
   Root: HKEY_LOCAL_MACHINE\System
 - Description: Network Shares
   Category: Network Shares
@@ -416,7 +416,7 @@ Rules:
   Category: Network Shares
   Author: Andrew Rathbun
   Comment: Displays drives that were mapped by the user
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\Map Network Drive MRU'
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\Map Network Drive MRU\*'
   Root: HKEY_USERS
 - Description: Network Shares
   Category: Network Shares
@@ -428,25 +428,25 @@ Rules:
   Category: User Accounts
   Author: Andrew Rathbun
   Comment: User accounts in SAM hive
-  Glob: SAM\Domains\Account\Users
+  Glob: SAM\Domains\Account\Users\*
   Root: SAM
 - Description: User Accounts (SOFTWARE)
   Category: User Accounts
   Author: Andrew Rathbun
   Comment: User accounts in SOFTWARE hive
-  Glob: Microsoft\Windows NT\CurrentVersion\ProfileList
+  Glob: Microsoft\Windows NT\CurrentVersion\ProfileList\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: User Accounts (SECURITY)
   Category: User Accounts
   Author: Andrew Rathbun
   Comment: Built-in accounts in SECURITY hive
-  Glob: Policy\Accounts\*
+  Glob: 'Policy\Accounts\{*,*\*}'
   Root: HKEY_LOCAL_MACHINE\Security
 - Description: Built-in User Accounts (SAM)
   Category: User Accounts
   Author: Andrew Rathbun
   Comment: Built-in accounts in SAM hive
-  Glob: SAM\Domains\Builtin\Aliases
+  Glob: SAM\Domains\Builtin\Aliases\*
   Root: SAM
 - Description: Sysinternals
   Category: Installed Software
@@ -486,19 +486,19 @@ Rules:
   Category: User Activity
   Author: Andrew Rathbun
   Comment: Displays paths that were typed by the user in Windows Explorer
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\TypedPaths'
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\TypedPaths\*'
   Root: HKEY_USERS
 - Description: TypedURLs
   Category: User Activity
   Author: Andrew Rathbun
   Comment: Internet Explorer/Edge Typed URLs
-  Glob: '*\Software\Microsoft\Internet Explorer\TypedURLs'
+  Glob: '*\Software\Microsoft\Internet Explorer\TypedURLs\*'
   Root: HKEY_USERS
 - Description: Microsoft Office MRU
   Category: User Activity
   Author: Andrew Rathbun
   Comment: Microsoft Office Recent Files, lower Item value (Value Name) = more recent
-  Glob: '*\SOFTWARE\Microsoft\Office\*\*\User MRU\*\File MRU'
+  Glob: '*\SOFTWARE\Microsoft\Office\*\*\User MRU\*\File MRU\*'
   Root: HKEY_USERS
 - Description: FirstFolder
   Category: User Activity
@@ -511,7 +511,7 @@ Rules:
   Category: Autoruns
   Author: Andrew Rathbun
   Comment: New in Windows 11, compare with other more researched Autoruns artifacts
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\RunNotification'
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\RunNotification\*'
   Root: HKEY_USERS
 - Description: Startup Programs
   Category: Autoruns
@@ -595,13 +595,13 @@ Rules:
   Category: Third Party Applications
   Author: Andrew Rathbun
   Comment: Total Commander Registry artifacts
-  Glob: Ghisler\Total Commander
+  Glob: Ghisler\Total Commander\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Total Commander
   Category: Third Party Applications
   Author: Andrew Rathbun
   Comment: Total Commander Registry artifacts
-  Glob: WOW6432Node\Ghisler\Total Commander
+  Glob: WOW6432Node\Ghisler\Total Commander\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: TeamViewer
   Category: Third Party Applications
@@ -637,7 +637,7 @@ Rules:
   Category: Third Party Applications
   Author: Andrew Rathbun
   Comment: Displays files which were opened Adobe Reader by the user
-  Glob: '*\Software\Adobe'
+  Glob: '*\Software\Adobe\*'
   Root: HKEY_USERS
 - Description: Adobe cRecentFolders
   Category: Third Party Applications
@@ -648,17 +648,17 @@ Rules:
 - Description: VisualStudio FileMRUList
   Category: User Activity
   Author: Andrew Rathbun
-  Glob: '*\Software\Microsoft\VisualStudio\*\FileMRUList'
+  Glob: '*\Software\Microsoft\VisualStudio\*\FileMRUList\*'
   Root: HKEY_USERS
 - Description: VisualStudio MRUItems
   Category: User Activity
   Author: Andrew Rathbun
-  Glob: '*\Software\Microsoft\VisualStudio\*\MRUItems\*\Items'
+  Glob: '*\Software\Microsoft\VisualStudio\*\MRUItems\*\Items\*'
   Root: HKEY_USERS
 - Description: VisualStudio MRUSettings
   Category: User Activity
   Author: Andrew Rathbun
-  Glob: '*\Software\Microsoft\VisualStudio\*\NewProjectDialog\MRUSettingsLocalProjectLocationEntries'
+  Glob: '*\Software\Microsoft\VisualStudio\*\NewProjectDialog\MRUSettingsLocalProjectLocationEntries\*'
   Root: HKEY_USERS
 - Description: 7-Zip
   Category: Third Party Applications
@@ -670,7 +670,7 @@ Rules:
   Category: Third Party Applications
   Author: Andrew Rathbun
   Comment: Displays history of archives that were used with WinRAR
-  Glob: '*\Software\WinRAR'
+  Glob: '*\Software\WinRAR\*'
   Root: HKEY_USERS
 - Description: Eraser
   Category: Third Party Applications
@@ -688,7 +688,7 @@ Rules:
   Category: Third Party Applications
   Author: Andrew Rathbun
   Comment: Macrium Reflect image storage directory
-  Glob: '*\Software\Macrium\Reflect\Recent Folders\Image\*'
+  Glob: '*\Software\Macrium\Reflect\Recent Folders\Image\{*,*\*}'
   Root: HKEY_USERS
 - Description: Macrium Reflect
   Category: Third Party Applications
@@ -725,7 +725,7 @@ Rules:
   Category: Third Party Applications
   Author: Andrew Rathbun
   Comment: Displays Macrium Image Guardian status
-  Glob: Macrium\Reflect\ImageGuardian
+  Glob: Macrium\Reflect\ImageGuardian\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Macrium Reflect
   Category: Third Party Applications
@@ -848,7 +848,7 @@ Rules:
   Category: Cloud Storage
   Author: Andrew Rathbun
   Comment: Displays folders present within a user's OneDrive
-  Glob: '*\Software\Microsoft\Office\*\Common\Internet\Server*\http*\*'
+  Glob: '*\Software\Microsoft\Office\*\Common\Internet\Server*\http*\{*,*\*}'
   Root: HKEY_USERS
 - Description: OneDrive
   Category: Cloud Storage
@@ -1003,7 +1003,7 @@ Rules:
   Category: Web Browsers
   Author: Andrew Rathbun
   Comment: Internet Explorer Registry artifacts
-  Glob: '*\Software\Microsoft\Internet Explorer\Main'
+  Glob: '*\Software\Microsoft\Internet Explorer\Main\*'
   Root: HKEY_USERS
 - Description: Internet Explorer
   Category: Web Browsers
@@ -1015,19 +1015,19 @@ Rules:
   Category: Web Browsers
   Author: Andrew Rathbun
   Comment: Internet Explorer Registry artifacts
-  Glob: '*\Software\Microsoft\Internet Explorer\NewWindows'
+  Glob: '*\Software\Microsoft\Internet Explorer\NewWindows\*'
   Root: HKEY_USERS
 - Description: Internet Explorer
   Category: Web Browsers
   Author: Andrew Rathbun
   Comment: Internet Explorer Registry artifacts
-  Glob: '*\Software\Microsoft\Internet Explorer\Suggested Sites\*'
+  Glob: '*\Software\Microsoft\Internet Explorer\Suggested Sites\{*,*\*}'
   Root: HKEY_USERS
 - Description: Internet Explorer
   Category: Web Browsers
   Author: Andrew Rathbun
   Comment: Internet Explorer Registry artifacts
-  Glob: '*\Software\Microsoft\Internet Explorer\ProtocolExecute\*'
+  Glob: '*\Software\Microsoft\Internet Explorer\ProtocolExecute\{*,*\*}'
   Root: HKEY_USERS
 - Description: Internet Explorer
   Category: Web Browsers
@@ -1063,31 +1063,31 @@ Rules:
   Category: Installed Software
   Author: Andrew Rathbun
   Comment: Tracks programs associated with file extensions
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts'
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\FileExts\*'
   Root: HKEY_USERS
 - Description: Add/Remove Programs Entries
   Category: Installed Software
   Author: Andrew Rathbun
   Comment: Displays installed software
-  Glob: Microsoft\Windows\CurrentVersion\Uninstall
+  Glob: Microsoft\Windows\CurrentVersion\Uninstall\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Add/Remove Programs Entries
   Category: Installed Software
   Author: Andrew Rathbun
   Comment: Displays installed software
-  Glob: WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall
+  Glob: WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Add/Remove Programs Entries
   Category: Installed Software
   Author: Andrew Rathbun
   Comment: Displays installed software
-  Glob: '*\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall'
+  Glob: '*\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*'
   Root: HKEY_USERS
 - Description: Products
   Category: Installed Software
   Author: Andrew Rathbun
   Comment: Displays all installed software packages
-  Glob: Microsoft\Windows\CurrentVersion\Installer\UserData\*\Products
+  Glob: Microsoft\Windows\CurrentVersion\Installer\UserData\*\Products\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Windows App List
   Category: Installed Software
@@ -1269,7 +1269,7 @@ Rules:
   Category: Threat Hunting
   Author: Andrew Rathbun
   Comment: Cobalt Strike Reflection Attack - Lockbit 2.0
-  Glob: Microsoft\PowerShell\info
+  Glob: Microsoft\PowerShell\info\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Restricted Admin Status
   Category: Threat Hunting
@@ -1448,12 +1448,12 @@ Rules:
 - Description: Session Manager KnownDLLs
   Category: ASEP
   Author: Troy Larson
-  Glob: ControlSet*\Control\Session Manager\KnownDLLs
+  Glob: ControlSet*\Control\Session Manager\KnownDLLs\*
   Root: HKEY_LOCAL_MACHINE\System
 - Description: Session Manager SubSystems
   Category: ASEP
   Author: Troy Larson
-  Glob: ControlSet*\Control\Session Manager\SubSystems
+  Glob: ControlSet*\Control\Session Manager\SubSystems\*
   Root: HKEY_LOCAL_MACHINE\System
 - Description: Terminal Server StartupPrograms
   Category: ASEP
@@ -1463,7 +1463,7 @@ Rules:
 - Description: Terminal Server WinStations RDP-Tcp
   Category: ASEP
   Author: Troy Larson
-  Glob: ControlSet*\Control\Terminal Server\WinStations\RDP-Tcp\TSMMRemotingAllowedApps
+  Glob: ControlSet*\Control\Terminal Server\WinStations\RDP-Tcp\TSMMRemotingAllowedApps\*
   Root: HKEY_LOCAL_MACHINE\System
 - Description: WOW KnownDLLs
   Category: ASEP
@@ -1603,7 +1603,7 @@ Rules:
 - Description: ShellEX IconHandler
   Category: ASEP Classes
   Author: Troy Larson
-  Glob: Classes\*\ShellEX\IconHandler
+  Glob: Classes\*\ShellEX\IconHandler\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: ShellEx PropertySheetHandlers
   Category: ASEP
@@ -1613,7 +1613,7 @@ Rules:
 - Description: CLSID PersistentHandler
   Category: ASEP
   Author: Troy Larson
-  Glob: Classes\CLSID\*\PersistentHandler
+  Glob: Classes\CLSID\*\PersistentHandler\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: cmdfile shell open command
   Category: ASEP
@@ -1758,7 +1758,7 @@ Rules:
 - Description: Wow6432 ShellEX IconHandler
   Category: ASEP Classes
   Author: Troy Larson
-  Glob: Classes\Wow6432Node\*\ShellEX\IconHandler
+  Glob: Classes\Wow6432Node\*\ShellEX\IconHandler\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 ShellEx PropertySheetHandlers
   Category: ASEP
@@ -1768,7 +1768,7 @@ Rules:
 - Description: Wow6432 CLSID PersistentHandler
   Category: ASEP
   Author: Troy Larson
-  Glob: Classes\Wow6432Node\CLSID\*\PersistentHandler
+  Glob: Classes\Wow6432Node\CLSID\*\PersistentHandler\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 CLSID TypeLib
   Category: ASEP
@@ -1903,22 +1903,22 @@ Rules:
 - Description: Internet Explorer Toolbar
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Internet Explorer\Toolbar
+  Glob: Microsoft\Internet Explorer\Toolbar\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Internet Explorer Toolbar ShellBrowser
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Internet Explorer\Toolbar\ShellBrowser
+  Glob: Microsoft\Internet Explorer\Toolbar\ShellBrowser\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Internet Explorer Toolbar WebBrowser
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Internet Explorer\Toolbar\WebBrowser
+  Glob: Microsoft\Internet Explorer\Toolbar\WebBrowser\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Internet Explorer URLSearchHooks
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Internet Explorer\URLSearchHooks
+  Glob: Microsoft\Internet Explorer\URLSearchHooks\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Office Addins
   Category: ASEP
@@ -1968,7 +1968,7 @@ Rules:
 - Description: Explorer SharedTaskScheduler
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\Explorer\SharedTaskScheduler
+  Glob: Microsoft\Windows\CurrentVersion\Explorer\SharedTaskScheduler\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Explorer ShellExecuteHooks
   Category: ASEP
@@ -2008,7 +2008,7 @@ Rules:
 - Description: Explorer Run
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\Policies\Explorer\Run
+  Glob: Microsoft\Windows\CurrentVersion\Policies\Explorer\Run\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Policies System
   Category: ASEP
@@ -2038,37 +2038,37 @@ Rules:
 - Description: RunOnce Setup
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\Runonce\Setup
+  Glob: Microsoft\Windows\CurrentVersion\Runonce\Setup\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: RunOnceEx
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\RunOnceEx
+  Glob: Microsoft\Windows\CurrentVersion\RunOnceEx\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: RunServices
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\RunServices
+  Glob: Microsoft\Windows\CurrentVersion\RunServices\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: RunServicesOnce
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\RunServicesOnce
+  Glob: Microsoft\Windows\CurrentVersion\RunServicesOnce\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: SharedDLLs
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\Shareddlls
+  Glob: Microsoft\Windows\CurrentVersion\Shareddlls\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Shell Extensions Approved
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\Shell Extensions\Approved
+  Glob: Microsoft\Windows\CurrentVersion\Shell Extensions\Approved\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: ShellServiceObjectDelayLoad
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad
+  Glob: Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Installed SDB
   Category: ASEP
@@ -2098,12 +2098,12 @@ Rules:
 - Description: Drivers
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows NT\CurrentVersion\Drivers
+  Glob: Microsoft\Windows NT\CurrentVersion\Drivers\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Drivers32
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows NT\CurrentVersion\Drivers32
+  Glob: Microsoft\Windows NT\CurrentVersion\Drivers32\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Font Drivers
   Category: ASEP
@@ -2158,17 +2158,17 @@ Rules:
 - Description: Microsoft Windows NT Terminal Server Run
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Run
+  Glob: Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Run\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Microsoft Windows NT Terminal Server Runonce
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Runonce
+  Glob: Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Runonce\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Microsoft Windows NT Terminal Server Runonceex
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Runonceex
+  Glob: Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Runonceex\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Microsoft Windows NT OsImagesFolder
   Category: ASEP
@@ -2239,7 +2239,7 @@ Rules:
 - Description: Winlogon AlternateShells AvailableShells
   Category: ASEP
   Author: Troy Larson
-  Glob: Microsoft\Windows NT\CurrentVersion\Winlogon\AlternateShells\AvailableShells
+  Glob: Microsoft\Windows NT\CurrentVersion\Winlogon\AlternateShells\AvailableShells\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Winlogon Notify
   Category: ASEP
@@ -2344,22 +2344,22 @@ Rules:
 - Description: Wow6432 IE Toolbar
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Internet Explorer\Toolbar
+  Glob: Wow6432Node\Microsoft\Internet Explorer\Toolbar\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 IE Toolbar ShellBrowser
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Internet Explorer\Toolbar\ShellBrowser
+  Glob: Wow6432Node\Microsoft\Internet Explorer\Toolbar\ShellBrowser\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 IE Toolbar WebBrowser
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Internet Explorer\Toolbar\WebBrowser
+  Glob: Wow6432Node\Microsoft\Internet Explorer\Toolbar\WebBrowser\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 IE URLSearchHooks
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Internet Explorer\URLSearchHooks
+  Glob: Wow6432Node\Microsoft\Internet Explorer\URLSearchHooks\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Office Addins
   Category: ASEP
@@ -2410,7 +2410,7 @@ Rules:
 - Description: Wow6432 Explorer SharedTaskScheduler
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Explorer\SharedTaskScheduler
+  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Explorer\SharedTaskScheduler\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Explorer ShellExecuteHooks
   Category: ASEP
@@ -2450,37 +2450,37 @@ Rules:
 - Description: Wow6432 RunOnce Setup
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Runonce\Setup
+  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Runonce\Setup\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 RunOnceEx
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\RunOnceEx
+  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\RunOnceEx\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 RunServices
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\RunServices
+  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\RunServices\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 RunServicesOnce
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\RunServicesOnce
+  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\RunServicesOnce\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 SharedDLLs
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Shareddlls
+  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Shareddlls\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Shell Extensions Approved
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved
+  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 ShellServiceObjectDelayLoad
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad
+  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\ShellServiceObjectDelayLoad\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Installed SDB
   Category: ASEP
@@ -2510,12 +2510,12 @@ Rules:
 - Description: Wow6432 Drivers
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers
+  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Drivers32
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32
+  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Drivers32\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Font Drivers
   Category: ASEP
@@ -2570,17 +2570,17 @@ Rules:
 - Description: Wow6432 Microsoft Windows NT Terminal Server Run
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Run
+  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Run\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Microsoft Windows NT Terminal Server Runonce
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Runonce
+  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Runonce\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Microsoft Windows NT Terminal Server Runonceex
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Runonceex
+  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Terminal Server\install\Software\Microsoft\Windows\CurrentVersion\Runonceex\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Microsoft Windows NT OsImagesFolder
   Category: ASEP
@@ -2651,7 +2651,7 @@ Rules:
 - Description: Wow6432 Winlogon AlternateShells AvailableShells
   Category: ASEP
   Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Winlogon\AlternateShells\AvailableShells
+  Glob: Wow6432Node\Microsoft\Windows NT\CurrentVersion\Winlogon\AlternateShells\AvailableShells\*
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 Winlogon Notify
   Category: ASEP
@@ -2706,7 +2706,7 @@ Rules:
 - Description: IE Approved Extensions
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Internet Explorer\Approved Extensions'
+  Glob: '*\Software\Microsoft\Internet Explorer\Approved Extensions\*'
   Root: HKEY_USERS
 - Description: IE DeskTop Components
   Category: ASEP
@@ -2746,27 +2746,27 @@ Rules:
 - Description: IE Toolbar ShellBrowser
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Internet Explorer\Toolbar\ShellBrowser'
+  Glob: '*\Software\Microsoft\Internet Explorer\Toolbar\ShellBrowser\*'
   Root: HKEY_USERS
 - Description: IE Toolbar WebBrowser
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Internet Explorer\Toolbar\WebBrowser'
+  Glob: '*\Software\Microsoft\Internet Explorer\Toolbar\WebBrowser\*'
   Root: HKEY_USERS
 - Description: IE URLSearchHooks
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Internet Explorer\URLSearchHooks'
-  Root: HKEY_USERS
-- Description: Office Addins
-  Category: ASEP
-  Author: Troy Larson
-  Glob: '*\Software\Microsoft\Office\*\Addins'
+  Glob: '*\Software\Microsoft\Internet Explorer\URLSearchHooks\*'
   Root: HKEY_USERS
 - Description: Office Addins
   Category: ASEP
   Author: Troy Larson
   Glob: '*\Software\Microsoft\Office\*\Addins\*'
+  Root: HKEY_USERS
+- Description: Office Addins
+  Category: ASEP
+  Author: Troy Larson
+  Glob: '*\Software\Microsoft\Office\*\Addins\*\*'
   Root: HKEY_USERS
 - Description: Explorer Browser Helper Objects
   Category: ASEP
@@ -2906,7 +2906,7 @@ Rules:
 - Description: Policies Explorer Run
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\Run'
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\Run\*'
   Root: HKEY_USERS
 - Description: Policies System Shell
   Category: ASEP
@@ -2931,17 +2931,17 @@ Rules:
 - Description: RunOnceEx
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\RunOnceEx'
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\RunOnceEx\*'
   Root: HKEY_USERS
 - Description: RunServices
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\RunServices'
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\RunServices\*'
   Root: HKEY_USERS
 - Description: RunServicesOnce
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\RunServicesOnce'
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\RunServicesOnce\*'
   Root: HKEY_USERS
 - Description: Shell Extensions Approved
   Category: ASEP
@@ -2956,27 +2956,27 @@ Rules:
 - Description: Drivers
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\drivers'
+  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\drivers\*'
   Root: HKEY_USERS
 - Description: Drivers32
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\drivers32'
+  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\drivers32\*'
   Root: HKEY_USERS
 - Description: Terminal Server Run
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\Terminal Server\Install\Software\Microsoft\Windows\CurrentVersion\Run'
+  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\Terminal Server\Install\Software\Microsoft\Windows\CurrentVersion\Run\*'
   Root: HKEY_USERS
 - Description: Terminal Server RunOnce
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\Terminal Server\Install\Software\Microsoft\Windows\CurrentVersion\RunOnce'
+  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\Terminal Server\Install\Software\Microsoft\Windows\CurrentVersion\RunOnce\*'
   Root: HKEY_USERS
 - Description: Terminal Server RunOnceEx
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\Terminal Server\Install\Software\Microsoft\Windows\CurrentVersion\RunOnceEx'
+  Glob: '*\Software\Microsoft\Windows NT\CurrentVersion\Terminal Server\Install\Software\Microsoft\Windows\CurrentVersion\RunOnceEx\*'
   Root: HKEY_USERS
 - Description: Load
   Category: ASEP
@@ -3061,22 +3061,22 @@ Rules:
 - Description: Wow6432 Internet Explorer Explorer Bars
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Wow6432Node\Microsoft\Internet Explorer\Explorer Bars'
+  Glob: '*\Software\Wow6432Node\Microsoft\Internet Explorer\Explorer Bars\*'
   Root: HKEY_USERS
 - Description: Wow6432 Internet Explorer Extension
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Wow6432Node\Microsoft\Internet Explorer\Extension'
-  Root: HKEY_USERS
-- Description: WOW6432Node Office Addins
-  Category: ASEP
-  Author: Troy Larson
-  Glob: '*\Software\Wow6432Node\Microsoft\Office\*\Addins'
+  Glob: '*\Software\Wow6432Node\Microsoft\Internet Explorer\Extension\*'
   Root: HKEY_USERS
 - Description: WOW6432Node Office Addins
   Category: ASEP
   Author: Troy Larson
   Glob: '*\Software\Wow6432Node\Microsoft\Office\*\Addins\*'
+  Root: HKEY_USERS
+- Description: WOW6432Node Office Addins
+  Category: ASEP
+  Author: Troy Larson
+  Glob: '*\Software\Wow6432Node\Microsoft\Office\*\Addins\*\*'
   Root: HKEY_USERS
 - Description: WOW6432Node Drivers32
   Category: ASEP
@@ -3086,12 +3086,12 @@ Rules:
 - Description: WOW6432Node Run
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Run'
+  Glob: '*\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Run\*'
   Root: HKEY_USERS
 - Description: WOW6432Node RunOnce
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\RunOnce'
+  Glob: '*\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\RunOnce\*'
   Root: HKEY_USERS
 - Description: .cmd
   Category: ASEP

@@ -267,6 +267,13 @@ var (
 			Columns:    standardColumns,
 		},
 		{
+			Name:       "TypedURLs",
+			Artifact:   "Windows.Registry.Hunter/Results",
+			RuleFilter: "TypedURLs",
+			Root:       reghiveTestDirectory,
+			Columns:    standardColumns,
+		},
+		{
 			Name:       "RDP",
 			Artifact:   "Windows.Registry.Hunter/Results",
 			RuleFilter: "RDP",

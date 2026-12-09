@@ -71,6 +71,657 @@
     }
   },
   {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 1",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D005C5B44B6300][O00000000]*C:\\Users\\eric\\Desktop\\aa\\Out\\Deduplicated.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 10",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D0003DA87E9F20][O00000000]*C:\\Users\\eric\\Desktop\\aa\\Out\\UsrClass.dat.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 11",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D0003CEF9DAC30][O00000000]*C:\\Users\\eric\\Desktop\\sasdasdad.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 12",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFFA1BE4A2F6E0][O00000000]*C:\\Users\\eric\\Desktop\\SBEWithFirstVisitAndLastExplored.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 13",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFF9EB01D87EF0][O00000000]*C:\\Users\\eric\\Desktop\\asdadsasd.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 14",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFF9E57649AA80][O00000000]*C:\\Users\\eric\\Desktop\\SBETestData.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 15",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFF78A547B2DA0][O00000000]*C:\\Users\\eric\\Desktop\\stronglifts-5x5-lb.xls"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 16",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFF4622D1D21D0][O00000000]*C:\\Users\\eric\\Desktop\\W38_PCAP_Analysis1.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 17",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD74E30A45250][O00000000]*C:\\Users\\eric\\Desktop\\Sans408 index.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 18",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD74A5234AF90][O00000000]*C:\\Users\\eric\\Desktop\\20140923112000_SBE_messages.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 19",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD6D9740CB1B0][O00000000]*C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\bin\\x86\\Debug\\20140922205238_SBE_messages.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 2",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D0040A9EB069D0][O00000000]*C:\\Users\\eric\\Desktop\\Dedupe data.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 20",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD6D8F3793280][O00000000]*C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\bin\\x86\\Debug\\20140922204846_SBE_messages.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 21",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD34D362CEC50][O00000000]*C:\\Users\\eric\\Desktop\\EmuleParser output.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 22",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD2ABB9BFF780][O00000000]*C:\\Users\\eric\\Desktop\\EmuleParser output1.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 23",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD2A9251CE3B0][O00000000]*C:\\temp\\foo.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 24",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD2A76C0B8760][O00000000]*C:\\Users\\eric\\Desktop\\Manperv\\RodAccts.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 25",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD2A3C23A8130][O00000000]*C:\\eMTP\\OUTPUT\\parsed_known_met.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 26",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD2A070133120][O00000000]*C:\\eMTP\\OUTPUT\\cummulative_output_from_parsed_met_files.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 27",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD2822A459B60][O00000000]*C:\\Users\\eric\\Desktop\\2002\\eMTP output.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 28",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD27FF8327690][O00000000]*C:\\eMTP\\OUTPUT\\parsed_part_met_files.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 29",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD1C655112331][O00000000]*C:\\Users\\eric\\Desktop\\base32sha1.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 3",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D0037B880C90D0][O00000000]*C:\\Users\\eric\\Desktop\\combined.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 30",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD1C62EAFD9C0][O00000000]*C:\\Users\\eric\\Desktop\\compare.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 31",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFD130C776F0D0][O00000000]*C:\\Users\\eric\\Desktop\\RodAccts.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 32",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFCEA6D72DF501][O00000000]*C:\\Users\\eric\\Desktop\\RodAccts.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 33",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFAD0DBB1E9F00][O00000000]*K:\\Copy of 18 Month TDY Voucher v3.4.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 34",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFAB722FBCFD91][O00000000]*D:\\temp\\TZWORKS\\bin\\vista.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 35",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFAAABB6016CF1][O00000000]*C:\\Users\\eric\\Desktop\\asdasd.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 36",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFA955F0BC2490][O00000000]*C:\\Users\\eric\\Desktop\\test.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 37",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFA95438F52290][O00000000]*C:\\temp\\out.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 38",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CFA9537BF8B3F0][O00000000]*C:\\temp\\out.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 39",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF9B95EC441170][O00000000]*C:\\Users\\eric\\Desktop\\BD.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 4",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D00368262845C0][O00000000]*C:\\Users\\eric\\Desktop\\aa\\sample\\UsrClass 2.dat.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 40",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF7C3CAC0F4E80][O00000000]*C:\\Users\\eric\\Desktop\\IP Audit.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 41",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF7B6DC6AB98E0][O00000000]*J:\\well\\yuscologistics\\Work product\\IPs geolocated.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 42",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF753C0FE7F0E2][O00000000]*I:\\ArchitectureMillworkDesign\\Unique IPs geolocated.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 43",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF753BD5B76541][O00000000]*I:\\ArchitectureMillworkDesign\\architecturalmillworkdesign-lt-05.06.2013_04.11.2014.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 44",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF753AB7D27610][O00000000]*D:\\temp\\yuscologistics\\Work product\\batch-lookup.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 45",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF753AAB161DA0][O00000000]*C:\\Users\\eric\\Desktop\\batch-lookup.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 46",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF753A74E5BD81][O00000000]*D:\\temp\\yuscologistics\\Work product\\Book1.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 47",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF753A61025711][O00000000]*D:\\temp\\yuscologistics\\Work product\\Email Contact.csv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 48",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF7537E4EAD500][O00000000]*D:\\temp\\chase.ingersol\\Work product\\Email Contact.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 49",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF753764EDF082][O00000000]*C:\\Users\\eric\\Desktop\\batch-lookup.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 5",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D00368258AA630][O00000000]*C:\\Users\\eric\\Desktop\\aa\\sample\\UsrClass 1.dat.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 50",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01CF7537240CE670][O00000000]*I:\\DirectSolution\\directsolution49-lt-06.24.2013_04.11.2014.xlsx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 6",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D003626AF1E360][O00000000]*D:\\temp\\hives\\Out\\AdminUsrClass.dat.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 7",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D003621CBFBAF0][O00000000]*D:\\temp\\hives\\Out\\weg UsrClass.dat.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 8",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D003620D5AB0B0][O00000000]*D:\\temp\\hives\\Out\\DanP_1UsrClass.dat.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Excel\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 9",
+    "Mtime": "2014-11-21T19:59:48Z",
+    "Details": "[F00000000][T01D002B3F19E0150][O00000000]*C:\\Users\\eric\\Desktop\\sadasddasasasdasdads.tsv"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\PowerPoint\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 1",
+    "Mtime": "2014-11-24T13:37:42Z",
+    "Details": "[F00000000][T01D007EBD2B969E2][O00000000]*C:\\Users\\eric\\Desktop\\INTRO TO COMPUTER FORENSICS.ppt"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\PowerPoint\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 2",
+    "Mtime": "2014-11-24T13:37:42Z",
+    "Details": "[F00000000][T01CFD36A1DAC29D0][O00000000]*C:\\Users\\eric\\Desktop\\Intro Slides 2014 revised.pptx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\PowerPoint\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 3",
+    "Mtime": "2014-11-24T13:37:42Z",
+    "Details": "[F00000000][T01CF9AE15BFBA010][O00000000]*D:\\Dropbox (Personal)\\Powerpoint\\Gigatribe Investigations.ppt.ppt"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\PowerPoint\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 4",
+    "Mtime": "2014-11-24T13:37:42Z",
+    "Details": "[F00000000][T01CF9AE0FFF79080][O00000000]*D:\\Dropbox (Personal)\\Powerpoint\\Gigatribe basic and advanced.ppt"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 1",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01D009A2F01ABB20][O00000000]*C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorerManual.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 10",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6D1C342C071][O00000000]*D:\\!ost2 test\\Paltalk\\chats\\im_978527481599078.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 11",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6CF10702A70][O00000000]*D:\\!ost2 test\\Paltalk\\chats\\im_9785274890493451.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 12",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6CF0ED406A0][O00000000]*D:\\!ost2 test\\Paltalk\\chats\\im_9785274895150280.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 13",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6CF0C0926D0][O00000000]*D:\\!ost2 test\\Paltalk\\chats\\im_9785274885060492.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 14",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6CF089B7750][O00000000]*D:\\!ost2 test\\Paltalk\\chats\\im_9785274884961160.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 15",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6C672792540][O00000000]*C:\\Users\\eric\\AppData\\Roaming\\Paltalk\\chats\\im_9805660585106392.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 16",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6C6711A0A70][O00000000]*C:\\Users\\eric\\AppData\\Roaming\\Paltalk\\chats\\im_9805660579899030.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 17",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6C65524C0D0][O00000000]*C:\\Users\\eric\\AppData\\Roaming\\Paltalk\\chats\\im_98056605188845.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 18",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6C5CB2AA3E0][O00000000]*C:\\Users\\eric\\AppData\\Roaming\\Paltalk\\chats\\im_9805660590506218.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 19",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6C5C77D2C42][O00000000]*C:\\Users\\eric\\AppData\\Roaming\\Paltalk\\chats\\im_9805660582121034.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 2",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01D0041B17563C60][O00000000]*D:\\Dropbox (Personal)\\EricZimmermanCV.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 20",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6C5C1AA1581][O00000000]*C:\\Users\\eric\\AppData\\Roaming\\Paltalk\\chats\\im_9805660597975437.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 21",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC22F75D26D50][O00000000]*C:\\temp\\im_9785274878355564.rtf"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 22",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC09466AFE510][O00000000]*C:\\Users\\eric\\Desktop\\FVTC Webinar Lesson Plan_TEMPLATE new 2014.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 23",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC091A724EE42][O00000000]*D:\\Dropbox (Personal)\\osTriage Objectives and test questions.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 24",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC0901170C320][O00000000]*D:\\Dropbox (Personal)\\osTriage training plan.doc"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 25",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC06AA34C32A0][O00000000]*C:\\Users\\eric\\Desktop\\Appeal response - client draft Aug 21 - rev-2.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 26",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFBD46B5D06E90][O00000000]*D:\\Dropbox (Personal)\\Appeal response.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 27",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFBD3E8DA35F70][O00000000]*C:\\Users\\eric\\Desktop\\IP Address.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 28",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF9D27497407A0][O00000000]*D:\\Dropbox (Personal)\\GOON2\\wishlist.doc"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 29",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF90A721F00530][O00000000]*J:\\jobs\\KSA OTD posting.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 3",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFFABCE0411130][O00000000]*C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\ShellBagsExplorerManual.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 30",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF90A6FAFF4D00][O00000000]*D:\\Dropbox (Personal)\\KSA.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 31",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF909D51508390][O00000000]*D:\\Dropbox (Personal)\\KSA OTD posting.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 32",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF90915BBA7E00][O00000000]*D:\\Dropbox (Personal)\\KSA old.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 33",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF9090834B6340][O00000000]*D:\\Dropbox (Personal)\\KSA Cyber TDY posting.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 34",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF8FF327072BC0][O00000000]*U:\\Sans netwars\\Level 1\\Level 1.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 35",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF7A83DACB3A52][O00000000]*C:\\Users\\eric\\Desktop\\TAP.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 36",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF7512170F3F10][O00000000]*C:\\Users\\eric\\Desktop\\dxtasy.doc"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 37",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CF74FB37E43632][O00000000]*D:\\Dropbox (Personal)\\XW training material\\!!!ERZ Class\\X-ways training outline.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 4",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFF84377CA5600][O00000000]*C:\\ProjectWorkingFolder\\GOON2\\GOON2\\GOON2Manual.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 5",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFE97686EB3D10][O00000000]*C:\\Users\\eric\\Desktop\\Payment info.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 6",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFD37523AC1BF0][O00000000]*C:\\Users\\eric\\Desktop\\How to get osTriage.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 7",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFD35506889910][O00000000]*C:\\Users\\eric\\Desktop\\osTriage webinar schedule.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 8",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFD10AF2EF2230][O00000000]*C:\\ProjectWorkingFolder\\osTriage2\\trunk\\osTriage2\\osTriageManual.docx"
+  },
+  {
+    "Description": "Microsoft Office MRU",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Office\\15.0\\Word\\User MRU\\AD_E4AD528701B6F14FEA4579C55D1CE68A7BC6B175E25472D710E2C350F620B4DE\\File MRU\\Item 9",
+    "Mtime": "2014-11-26T18:01:01Z",
+    "Details": "[F00000000][T01CFC6D1D22B47B0][O00000000]*D:\\!ost2 test\\Paltalk\\chats\\im_9785274818365163.rtf"
+  },
+  {
+    "Description": "Network Drive MRU",
+    "Category": "Network Shares",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Map Network Drive MRU\\MRUList",
+    "Mtime": "2014-10-24T15:17:40Z",
+    "Details": "a"
+  },
+  {
+    "Description": "Network Drive MRU",
+    "Category": "Network Shares",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Map Network Drive MRU\\a",
+    "Mtime": "2014-10-24T15:17:40Z",
+    "Details": "\\\\su-svr03\\GOON\\api"
+  },
+  {
     "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
     "Category": "User Activity",
     "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU",
@@ -88,5 +739,418 @@
       "MRU": [],
       "All": {}
     }
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File1",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\Registry\\Source\\UtilityClasses\\Helpers.cs"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File10",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBagTypes\\ShellBag0x2e.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File11",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBagTypes\\ShellBag0x52.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File12",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBagTypes\\ShellBagZipContents.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File13",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBagTypes\\ShellBag.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File14",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBagTypes\\ShellBag0x32.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File15",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBagTypes\\ShellBag0x74.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File16",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\Main.cs"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File17",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBags.cs"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File18",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\Main.Designer.cs"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File19",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\Main.resx"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File2",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\Registry\\Source\\UtilityClasses\\ControlExtensions.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File20",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\App.config"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File21",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "c:\\projectworkingfolder\\shellbagsexplorer\\shellbagsexplorer\\!changes.txt"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File22",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\Properties\\Resources.resx"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File23",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\SBE\\Properties\\AssemblyInfo.cs"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File24",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\Properties\\AssemblyInfo.cs"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File25",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\XWFManager\\XWFManager\\trunk\\XWFManager\\My Project\\AssemblyInfo.vb"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File3",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\Registry\\Source\\UtilityClasses\\StreamReaderHelper.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File4",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\Registry\\Source\\Properties\\AssemblyInfo.cs"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File5",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\Registry\\Source\\RegistryBlock.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File6",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBagUtils.cs"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File7",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBagTypes\\ShellBag0x1f.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File8",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ExtensionBlocks\\Beef0025.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio FileMRUList",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\FileMRUList\\File9",
+    "Mtime": "2014-12-08T14:14:27Z",
+    "Details": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBags\\ShellBagTypes\\ShellBag0x3a.cs|{A6C744A8-0E4A-4FC6-886A-064283054674}"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\0",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "post"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\1",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "web"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\2",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "drawing"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\3",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "forms"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\4",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "spreads"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\5",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "applif"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\6",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "gur"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\7",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "system.ne"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\8",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "system.net"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{28e161ec-15cc-424e-bee7-22a7c3a0c00c}\\Items\\9",
+    "Mtime": "2014-10-30T12:58:44Z",
+    "Details": "prese"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{699ae8f1-ac3f-44b6-8dd1-2f8af0e31311}\\Items\\0",
+    "Mtime": "2014-07-30T12:28:20Z",
+    "Details": "post"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{699ae8f1-ac3f-44b6-8dd1-2f8af0e31311}\\Items\\1",
+    "Mtime": "2014-07-30T12:28:20Z",
+    "Details": "thread"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{699ae8f1-ac3f-44b6-8dd1-2f8af0e31311}\\Items\\2",
+    "Mtime": "2014-07-30T12:28:20Z",
+    "Details": "maid"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\0",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "postsharp"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\1",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "service"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\10",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "servicestack interface"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\11",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "servicestack"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\12",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "servicestack client"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\13",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "postsharp thr"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\2",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "nlog"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\3",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "postsharp thr"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\4",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "ex"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\5",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "exiflib"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\6",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "servicestack redis"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\7",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "servicestack loggin"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\8",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "servicestack logging"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{85566d5f-e585-411f-b299-5bf006e9f11e}\\Items\\9",
+    "Mtime": "2014-11-20T22:01:29Z",
+    "Details": "servicestack nlog"
+  },
+  {
+    "Description": "VisualStudio MRUItems",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\MRUItems\\{eaad063d-1234-4c08-be64-622348f6d982}\\Items\\0",
+    "Mtime": "2014-05-28T16:18:40Z",
+    "Details": "text"
+  },
+  {
+    "Description": "VisualStudio MRUSettings",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\NewProjectDialog\\MRUSettingsLocalProjectLocationEntries\\MaximumEntries",
+    "Mtime": "2014-12-08T14:57:47Z",
+    "Details": 5
+  },
+  {
+    "Description": "VisualStudio MRUSettings",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\NewProjectDialog\\MRUSettingsLocalProjectLocationEntries\\Value0",
+    "Mtime": "2014-12-08T14:57:47Z",
+    "Details": "c:\\users\\eric\\documents\\visual studio 2013\\Projects"
+  },
+  {
+    "Description": "VisualStudio MRUSettings",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\NewProjectDialog\\MRUSettingsLocalProjectLocationEntries\\Value1",
+    "Mtime": "2014-12-08T14:57:47Z",
+    "Details": "c:\\users\\eric\\documents\\visual studio 2013\\Projects"
+  },
+  {
+    "Description": "VisualStudio MRUSettings",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\NewProjectDialog\\MRUSettingsLocalProjectLocationEntries\\Value2",
+    "Mtime": "2014-12-08T14:57:47Z",
+    "Details": "c:\\users\\eric\\documents\\visual studio 2013\\Projects"
+  },
+  {
+    "Description": "VisualStudio MRUSettings",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\NewProjectDialog\\MRUSettingsLocalProjectLocationEntries\\Value3",
+    "Mtime": "2014-12-08T14:57:47Z",
+    "Details": "c:\\users\\eric\\documents\\visual studio 2013\\Projects"
+  },
+  {
+    "Description": "VisualStudio MRUSettings",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\VisualStudio\\12.0\\NewProjectDialog\\MRUSettingsLocalProjectLocationEntries\\Value4",
+    "Mtime": "2014-12-08T14:57:47Z",
+    "Details": "c:\\users\\eric\\documents\\visual studio 2013\\Projects"
   }
 ]
