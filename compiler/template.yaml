@@ -150,6 +150,10 @@ required_permissions:
 implied_permissions:
 - IMPERSONATION
 
+imports:
+  # Provides the shell item (PIDL) parser profile used by the ComDlg32 rules.
+  - Windows.Forensics.Lnk
+
 export: |
     LET _info <= SELECT * FROM info()
     LET S = scope()
