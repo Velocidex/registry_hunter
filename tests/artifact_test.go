@@ -152,6 +152,15 @@ func (self *RegistryHunterTestSuite) SetupTest() {
 		}
 	}
 
+	// The artifact only maps UsrClass.dat from its usual location
+	usrclass_dir := reghiveTestDirectory + "/Users/user1/AppData/Local/Microsoft/Windows/"
+	err = os.MkdirAll(usrclass_dir, 0700)
+	require.NoError(self.T(), err)
+	data, err := os.ReadFile(reghiveTestDirectory + "/Users/user1/UsrClass-win7.dat")
+	require.NoError(self.T(), err)
+	err = os.WriteFile(usrclass_dir+"UsrClass.dat", data, 0600)
+	require.NoError(self.T(), err)
+
 	// Make sure env config does not interfere with this test
 	os.Setenv("VELOCIRAPTOR_CONFIG", "")
 }
@@ -270,6 +279,13 @@ var (
 			Name:       "TypedURLs",
 			Artifact:   "Windows.Registry.Hunter/Results",
 			RuleFilter: "TypedURLs",
+			Root:       reghiveTestDirectory,
+			Columns:    standardColumns,
+		},
+		{
+			Name:       "MuiCache",
+			Artifact:   "Windows.Registry.Hunter/Results",
+			RuleFilter: "MuiCache",
 			Root:       reghiveTestDirectory,
 			Columns:    standardColumns,
 		},

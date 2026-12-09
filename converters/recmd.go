@@ -227,7 +227,7 @@ func mapHive(name string, rule *config.RegistryRule) error {
 	case "USRCLASS":
 		// Rely on mapping C:\Users\*\UserClass.Dat
 		rule.Root = "HKEY_USERS"
-		rule.Glob = "*\\Software\\Classes"
+		rule.Glob = "*\\Software\\Classes\\"
 
 		// The BCD hive file is usually located in the boot partition
 		// so we can not remap the raw map. We need to rely on the API

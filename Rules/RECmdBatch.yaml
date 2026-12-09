@@ -468,13 +468,13 @@ Rules:
   Category: Program Execution
   Author: Andrew Rathbun
   Comment: Displays new applications that have been executed within Windows
-  Glob: '*\Software\ClassesLocal Settings\Software\Microsoft\Windows\Shell\MuiCache'
+  Glob: '*\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MuiCache\*'
   Root: HKEY_USERS
 - Description: MuiCache (2000/XP/2003)
   Category: Program Execution
   Author: Andrew Rathbun
   Comment: Displays new applications that have been executed within Windows
-  Glob: '*\Software\ClassesSoftware\Microsoft\Windows\ShellNoRoam\MUICache'
+  Glob: '*\Software\Classes\Software\Microsoft\Windows\ShellNoRoam\MUICache\*'
   Root: HKEY_USERS
 - Description: Pinned Taskbar Items
   Category: User Activity
@@ -1093,7 +1093,7 @@ Rules:
   Category: Installed Software
   Author: Andrew Rathbun
   Comment: Displays all Windows applications installed on this system
-  Glob: '*\Software\ClassesLocal Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository'
+  Glob: '*\Software\Classes\Local Settings\Software\Microsoft\Windows\CurrentVersion\AppModel\Repository\*'
   Root: HKEY_USERS
 - Description: VSS
   Category: Volume Shadow Copies
@@ -1200,7 +1200,7 @@ Rules:
   Category: Threat Hunting
   Author: Andrew Rathbun
   Comment: Exefile hijack shows e.g. path to a binary
-  Glob: '*\Software\ClassesExefile\Shell\Open\Command\@'
+  Glob: '*\Software\Classes\Exefile\Shell\Open\Command\@'
   Root: HKEY_USERS
 - Description: Hades IOCs
   Category: Threat Hunting
@@ -3096,137 +3096,137 @@ Rules:
 - Description: .cmd
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes.cmd\@'
+  Glob: '*\Software\Classes\.cmd\@'
   Root: HKEY_USERS
 - Description: .cmd PersistentHandler
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes.cmd\PersistentHandler\@'
+  Glob: '*\Software\Classes\.cmd\PersistentHandler\@'
   Root: HKEY_USERS
 - Description: .exe
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes.exe\@'
+  Glob: '*\Software\Classes\.exe\@'
   Root: HKEY_USERS
 - Description: .exe PersistentHandler
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes.exe\PersistentHandler\@'
+  Glob: '*\Software\Classes\.exe\PersistentHandler\@'
   Root: HKEY_USERS
 - Description: cmdfile
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classescmdfile\@'
+  Glob: '*\Software\Classes\cmdfile\@'
   Root: HKEY_USERS
 - Description: exefile
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classesexefile\@'
+  Glob: '*\Software\Classes\exefile\@'
   Root: HKEY_USERS
 - Description: Htmlfile Open
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesHtmlfile\Shell\Open\Command\@'
+  Glob: '*\Software\Classes\Htmlfile\Shell\Open\Command\@'
   Root: HKEY_USERS
 - Description: ShellEx ColumnHandlers
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes*\ShellEx\ColumnHandlers\@'
+  Glob: '*\Software\Classes\*\ShellEx\ColumnHandlers\@'
   Root: HKEY_USERS
 - Description: ShellEx ContextMenuHandlers
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes*\ShellEx\ContextMenuHandlers\@'
+  Glob: '*\Software\Classes\*\ShellEx\ContextMenuHandlers\@'
   Root: HKEY_USERS
 - Description: ShellEx CopyHookHandlers
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes*\ShellEx\CopyHookHandlers\@'
+  Glob: '*\Software\Classes\*\ShellEx\CopyHookHandlers\@'
   Root: HKEY_USERS
 - Description: ShellEx DragDropHandlers
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes*\ShellEx\DragDropHandlers\@'
+  Glob: '*\Software\Classes\*\ShellEx\DragDropHandlers\@'
   Root: HKEY_USERS
 - Description: ShellEx ExtShellFolderViews
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes*\ShellEx\ExtShellFolderViews\@'
+  Glob: '*\Software\Classes\*\ShellEx\ExtShellFolderViews\@'
   Root: HKEY_USERS
 - Description: ShellEx PropertySheetHandlers
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\Classes*\ShellEx\PropertySheetHandlers\@'
+  Glob: '*\Software\Classes\*\ShellEx\PropertySheetHandlers\@'
   Root: HKEY_USERS
 - Description: Directory Background ContextMenuHandlers
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesDirectory\Background\ShellEx\ContextMenuHandlers\@'
+  Glob: '*\Software\Classes\Directory\Background\ShellEx\ContextMenuHandlers\@'
   Root: HKEY_USERS
 - Description: CLSID LocalServer32
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesCLSID\*\LocalServer32\@'
+  Glob: '*\Software\Classes\CLSID\*\LocalServer32\@'
   Root: HKEY_USERS
 - Description: CLSID LocalServer32
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesCLSID\*\LocalServer32\Assembly'
+  Glob: '*\Software\Classes\CLSID\*\LocalServer32\Assembly'
   Root: HKEY_USERS
 - Description: CLSID PersistentHandler
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesCLSID\*\PersistentHandler'
+  Glob: '*\Software\Classes\CLSID\*\PersistentHandler\*'
   Root: HKEY_USERS
 - Description: CLSID TypeLib
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesCLSID\*\TypeLib\@'
+  Glob: '*\Software\Classes\CLSID\*\TypeLib\@'
   Root: HKEY_USERS
 - Description: CLSID Instance CLSID
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesCLSID\*\Instance\**\CLSID'
+  Glob: '*\Software\Classes\CLSID\*\Instance\**\CLSID'
   Root: HKEY_USERS
 - Description: CLSID Instance FriendlyName
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesCLSID\*\Instance\**\FriendlyName'
+  Glob: '*\Software\Classes\CLSID\*\Instance\**\FriendlyName'
   Root: HKEY_USERS
 - Description: Interface ProxyStubClsid32
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesInterface\*\ProxyStubClsid32\@'
+  Glob: '*\Software\Classes\Interface\*\ProxyStubClsid32\@'
   Root: HKEY_USERS
 - Description: Protocols CLSID
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesProtocols\Filter\*\CLSID'
+  Glob: '*\Software\Classes\Protocols\Filter\*\CLSID'
   Root: HKEY_USERS
 - Description: Protocols Handler
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesProtocols\Handler\*\@'
+  Glob: '*\Software\Classes\Protocols\Handler\*\@'
   Root: HKEY_USERS
 - Description: Protocols Handler CLSID
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesProtocols\Handler\*\CLSID'
+  Glob: '*\Software\Classes\Protocols\Handler\*\CLSID'
   Root: HKEY_USERS
 - Description: Protocols Name-Space Handler
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesProtocols\Name-Space Handler\*\**\@'
+  Glob: '*\Software\Classes\Protocols\Name-Space Handler\*\**\@'
   Root: HKEY_USERS
 - Description: ProtocolsName-Space Handler CLSID
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesProtocols\Name-Space Handler\*\**\CLSID'
+  Glob: '*\Software\Classes\Protocols\Name-Space Handler\*\**\CLSID'
   Root: HKEY_USERS
 - Description: TypeLib
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesTypeLib\*\*\@'
+  Glob: '*\Software\Classes\TypeLib\*\*\@'
   Root: HKEY_USERS
 - Description: TypeLib Win32
   Category: ASEP
@@ -3236,7 +3236,7 @@ Rules:
 - Description: TypeLib Win64
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesTypeLib?*\*\*\win64\**\@'
+  Glob: '*\Software\Classes\TypeLib?*\*\*\win64\**\@'
   Root: HKEY_USERS
 - Description: Wow6432Node CLSID InprocServer32
   Category: ASEP
@@ -3246,40 +3246,40 @@ Rules:
 - Description: Wow6432Node CLSID InprocServer32
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesWow6432Node\CLSID\*\InprocServer32\Assembly'
+  Glob: '*\Software\Classes\Wow6432Node\CLSID\*\InprocServer32\Assembly'
   Root: HKEY_USERS
 - Description: Wow6432Node CLSID LocalServer32
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesWow6432Node\CLSID\*\LocalServer32\@'
+  Glob: '*\Software\Classes\Wow6432Node\CLSID\*\LocalServer32\@'
   Root: HKEY_USERS
 - Description: Wow6432Node CLSID LocalServer32
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesWow6432Node\CLSID\*\LocalServer32\Assembly'
+  Glob: '*\Software\Classes\Wow6432Node\CLSID\*\LocalServer32\Assembly'
   Root: HKEY_USERS
 - Description: Wow6432Node CLSID PersistentHandler
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesWow6432Node\CLSID\*\PersistentHandler'
+  Glob: '*\Software\Classes\Wow6432Node\CLSID\*\PersistentHandler\*'
   Root: HKEY_USERS
 - Description: Wow6432Node CLSID TypeLib
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesWow6432Node\CLSID\*\TypeLib\@'
+  Glob: '*\Software\Classes\Wow6432Node\CLSID\*\TypeLib\@'
   Root: HKEY_USERS
 - Description: Wow6432Node CLSID Instance CLSID
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesWow6432Node\CLSID\*\Instance\**\CLSID'
+  Glob: '*\Software\Classes\Wow6432Node\CLSID\*\Instance\**\CLSID'
   Root: HKEY_USERS
 - Description: Wow6432Node CLSID Instance FriendlyName
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesWow6432Node\CLSID\*\Instance\**\FriendlyName'
+  Glob: '*\Software\Classes\Wow6432Node\CLSID\*\Instance\**\FriendlyName'
   Root: HKEY_USERS
 - Description: Wow6432Node Interface ProxyStubClsid32
   Category: ASEP
   Author: Troy Larson
-  Glob: '*\Software\ClassesWow6432Node\Interface\*\ProxyStubClsid32\@'
+  Glob: '*\Software\Classes\Wow6432Node\Interface\*\ProxyStubClsid32\@'
   Root: HKEY_USERS
