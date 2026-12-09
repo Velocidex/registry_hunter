@@ -1041,12 +1041,6 @@ Rules:
   Comment: Internet Explorer Registry artifacts
   Glob: '*\Software\Microsoft\Internet Explorer\Main\WindowsSearch\**'
   Root: HKEY_USERS
-- Description: Internet Explorer
-  Category: Web Browsers
-  Author: Andrew Rathbun
-  Comment: Internet Explorer Registry artifacts
-  Glob: '*\Software\Microsoft\Internet Explorer\Main\WindowsSearch'
-  Root: HKEY_USERS
 - Description: Microsoft Edge
   Category: Web Browsers
   Author: Andrew Rathbun
@@ -1335,11 +1329,6 @@ Rules:
   Comment: Displays the connections made by MS Office - IOCs found here for CVE-2022-30190
   Glob: '*\Software\Microsoft\Office\*\Common\Internet\Server Cache\**'
   Root: HKEY_USERS
-- Description: Select ControlSet
-  Category: ASEP
-  Author: Troy Larson
-  Glob: Select
-  Root: HKEY_LOCAL_MACHINE\System
 - Description: ServiceControlManagerExtension
   Category: ASEP
   Author: Troy Larson
@@ -2025,16 +2014,6 @@ Rules:
   Author: Troy Larson
   Glob: Microsoft\Windows\CurrentVersion\Policies\System\Userinit
   Root: HKEY_LOCAL_MACHINE\Software
-- Description: Run
-  Category: ASEP
-  Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\Run
-  Root: HKEY_LOCAL_MACHINE\Software
-- Description: RunOnce
-  Category: ASEP
-  Author: Troy Larson
-  Glob: Microsoft\Windows\CurrentVersion\Runonce
-  Root: HKEY_LOCAL_MACHINE\Software
 - Description: RunOnce Setup
   Category: ASEP
   Author: Troy Larson
@@ -2436,16 +2415,6 @@ Rules:
   Category: ASEP
   Author: Troy Larson
   Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Internet Settings\AutoConfigURL
-  Root: HKEY_LOCAL_MACHINE\Software
-- Description: Wow6432 Run
-  Category: ASEP
-  Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Run
-  Root: HKEY_LOCAL_MACHINE\Software
-- Description: Wow6432 RunOnce
-  Category: ASEP
-  Author: Troy Larson
-  Glob: Wow6432Node\Microsoft\Windows\CurrentVersion\Runonce
   Root: HKEY_LOCAL_MACHINE\Software
 - Description: Wow6432 RunOnce Setup
   Category: ASEP
@@ -2918,16 +2887,6 @@ Rules:
   Author: Troy Larson
   Glob: '*\Software\Microsoft\Windows\CurrentVersion\Policies\System\UserInit'
   Root: HKEY_USERS
-- Description: Run
-  Category: ASEP
-  Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Run'
-  Root: HKEY_USERS
-- Description: RunOnce
-  Category: ASEP
-  Author: Troy Larson
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\RunOnce'
-  Root: HKEY_USERS
 - Description: RunOnceEx
   Category: ASEP
   Author: Troy Larson
@@ -3228,20 +3187,10 @@ Rules:
   Author: Troy Larson
   Glob: '*\Software\Classes\TypeLib\*\*\@'
   Root: HKEY_USERS
-- Description: TypeLib Win32
-  Category: ASEP
-  Author: Troy Larson
-  Glob: '*\Software\ClassesTypeLib\*\*\*\win32\**\@'
-  Root: HKEY_USERS
 - Description: TypeLib Win64
   Category: ASEP
   Author: Troy Larson
   Glob: '*\Software\Classes\TypeLib?*\*\*\win64\**\@'
-  Root: HKEY_USERS
-- Description: Wow6432Node CLSID InprocServer32
-  Category: ASEP
-  Author: Troy Larson
-  Glob: '*\Software\ClassesWow6432Node\CLSID\*\InprocServer32\@'
   Root: HKEY_USERS
 - Description: Wow6432Node CLSID InprocServer32
   Category: ASEP

@@ -428,7 +428,7 @@
    "Category": "Devices",
    "Author": "Andrew Rathbun",
    "Comment": "Displays a list of SCSI devices connected to this system",
-   "Glob": "ControlSet*\\Enum\\SCSI",
+   "Glob": "ControlSet*\\Enum\\SCSI\\*",
    "Root": "HKEY_LOCAL_MACHINE\\System"
   },
   {
@@ -460,7 +460,7 @@
    "Category": "Network Shares",
    "Author": "Andrew Rathbun",
    "Comment": "Displays drives that were mapped by the user",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Map Network Drive MRU",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Map Network Drive MRU\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -476,7 +476,7 @@
    "Category": "User Accounts",
    "Author": "Andrew Rathbun",
    "Comment": "User accounts in SAM hive",
-   "Glob": "SAM\\Domains\\Account\\Users",
+   "Glob": "SAM\\Domains\\Account\\Users\\*",
    "Root": "SAM"
   },
   {
@@ -484,7 +484,7 @@
    "Category": "User Accounts",
    "Author": "Andrew Rathbun",
    "Comment": "User accounts in SOFTWARE hive",
-   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\ProfileList",
+   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\ProfileList\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -496,11 +496,19 @@
    "Root": "HKEY_LOCAL_MACHINE\\Security"
   },
   {
+   "Description": "User Accounts (SECURITY)",
+   "Category": "User Accounts",
+   "Author": "Andrew Rathbun",
+   "Comment": "Built-in accounts in SECURITY hive",
+   "Glob": "Policy\\Accounts\\*\\*",
+   "Root": "HKEY_LOCAL_MACHINE\\Security"
+  },
+  {
    "Description": "Built-in User Accounts (SAM)",
    "Category": "User Accounts",
    "Author": "Andrew Rathbun",
    "Comment": "Built-in accounts in SAM hive",
-   "Glob": "SAM\\Domains\\Builtin\\Aliases",
+   "Glob": "SAM\\Domains\\Builtin\\Aliases\\*",
    "Root": "SAM"
   },
   {
@@ -525,7 +533,7 @@
    "Category": "Program Execution",
    "Author": "Andrew Rathbun",
    "Comment": "Displays new applications that have been executed within Windows",
-   "Glob": "*\\Software\\ClassesLocal Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache",
+   "Glob": "*\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -533,7 +541,7 @@
    "Category": "Program Execution",
    "Author": "Andrew Rathbun",
    "Comment": "Displays new applications that have been executed within Windows",
-   "Glob": "*\\Software\\ClassesSoftware\\Microsoft\\Windows\\ShellNoRoam\\MUICache",
+   "Glob": "*\\Software\\Classes\\Software\\Microsoft\\Windows\\ShellNoRoam\\MUICache\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -549,7 +557,7 @@
    "Category": "User Activity",
    "Author": "Andrew Rathbun",
    "Comment": "Displays paths that were typed by the user in Windows Explorer",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\TypedPaths",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\TypedPaths\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -557,7 +565,7 @@
    "Category": "User Activity",
    "Author": "Andrew Rathbun",
    "Comment": "Internet Explorer/Edge Typed URLs",
-   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\TypedURLs",
+   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\TypedURLs\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -565,7 +573,7 @@
    "Category": "User Activity",
    "Author": "Andrew Rathbun",
    "Comment": "Microsoft Office Recent Files, lower Item value (Value Name) = more recent",
-   "Glob": "*\\SOFTWARE\\Microsoft\\Office\\*\\*\\User MRU\\*\\File MRU",
+   "Glob": "*\\SOFTWARE\\Microsoft\\Office\\*\\*\\User MRU\\*\\File MRU\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -581,7 +589,7 @@
    "Category": "Autoruns",
    "Author": "Andrew Rathbun",
    "Comment": "New in Windows 11, compare with other more researched Autoruns artifacts",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\RunNotification",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\RunNotification\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -693,7 +701,7 @@
    "Category": "Third Party Applications",
    "Author": "Andrew Rathbun",
    "Comment": "Total Commander Registry artifacts",
-   "Glob": "Ghisler\\Total Commander",
+   "Glob": "Ghisler\\Total Commander\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -701,7 +709,7 @@
    "Category": "Third Party Applications",
    "Author": "Andrew Rathbun",
    "Comment": "Total Commander Registry artifacts",
-   "Glob": "WOW6432Node\\Ghisler\\Total Commander",
+   "Glob": "WOW6432Node\\Ghisler\\Total Commander\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -749,7 +757,7 @@
    "Category": "Third Party Applications",
    "Author": "Andrew Rathbun",
    "Comment": "Displays files which were opened Adobe Reader by the user",
-   "Glob": "*\\Software\\Adobe",
+   "Glob": "*\\Software\\Adobe\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -764,21 +772,21 @@
    "Description": "VisualStudio FileMRUList",
    "Category": "User Activity",
    "Author": "Andrew Rathbun",
-   "Glob": "*\\Software\\Microsoft\\VisualStudio\\*\\FileMRUList",
+   "Glob": "*\\Software\\Microsoft\\VisualStudio\\*\\FileMRUList\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "VisualStudio MRUItems",
    "Category": "User Activity",
    "Author": "Andrew Rathbun",
-   "Glob": "*\\Software\\Microsoft\\VisualStudio\\*\\MRUItems\\*\\Items",
+   "Glob": "*\\Software\\Microsoft\\VisualStudio\\*\\MRUItems\\*\\Items\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "VisualStudio MRUSettings",
    "Category": "User Activity",
    "Author": "Andrew Rathbun",
-   "Glob": "*\\Software\\Microsoft\\VisualStudio\\*\\NewProjectDialog\\MRUSettingsLocalProjectLocationEntries",
+   "Glob": "*\\Software\\Microsoft\\VisualStudio\\*\\NewProjectDialog\\MRUSettingsLocalProjectLocationEntries\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -794,7 +802,7 @@
    "Category": "Third Party Applications",
    "Author": "Andrew Rathbun",
    "Comment": "Displays history of archives that were used with WinRAR",
-   "Glob": "*\\Software\\WinRAR",
+   "Glob": "*\\Software\\WinRAR\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -819,6 +827,14 @@
    "Author": "Andrew Rathbun",
    "Comment": "Macrium Reflect image storage directory",
    "Glob": "*\\Software\\Macrium\\Reflect\\Recent Folders\\Image\\*",
+   "Root": "HKEY_USERS"
+  },
+  {
+   "Description": "Macrium Reflect",
+   "Category": "Third Party Applications",
+   "Author": "Andrew Rathbun",
+   "Comment": "Macrium Reflect image storage directory",
+   "Glob": "*\\Software\\Macrium\\Reflect\\Recent Folders\\Image\\*\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -867,7 +883,7 @@
    "Category": "Third Party Applications",
    "Author": "Andrew Rathbun",
    "Comment": "Displays Macrium Image Guardian status",
-   "Glob": "Macrium\\Reflect\\ImageGuardian",
+   "Glob": "Macrium\\Reflect\\ImageGuardian\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -1029,6 +1045,14 @@
    "Author": "Andrew Rathbun",
    "Comment": "Displays folders present within a user's OneDrive",
    "Glob": "*\\Software\\Microsoft\\Office\\*\\Common\\Internet\\Server*\\http*\\*",
+   "Root": "HKEY_USERS"
+  },
+  {
+   "Description": "OneDrive",
+   "Category": "Cloud Storage",
+   "Author": "Andrew Rathbun",
+   "Comment": "Displays folders present within a user's OneDrive",
+   "Glob": "*\\Software\\Microsoft\\Office\\*\\Common\\Internet\\Server*\\http*\\*\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -1230,7 +1254,7 @@
    "Category": "Web Browsers",
    "Author": "Andrew Rathbun",
    "Comment": "Internet Explorer Registry artifacts",
-   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Main",
+   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Main\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -1246,7 +1270,7 @@
    "Category": "Web Browsers",
    "Author": "Andrew Rathbun",
    "Comment": "Internet Explorer Registry artifacts",
-   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\NewWindows",
+   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\NewWindows\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -1262,7 +1286,23 @@
    "Category": "Web Browsers",
    "Author": "Andrew Rathbun",
    "Comment": "Internet Explorer Registry artifacts",
+   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Suggested Sites\\*\\*",
+   "Root": "HKEY_USERS"
+  },
+  {
+   "Description": "Internet Explorer",
+   "Category": "Web Browsers",
+   "Author": "Andrew Rathbun",
+   "Comment": "Internet Explorer Registry artifacts",
    "Glob": "*\\Software\\Microsoft\\Internet Explorer\\ProtocolExecute\\*",
+   "Root": "HKEY_USERS"
+  },
+  {
+   "Description": "Internet Explorer",
+   "Category": "Web Browsers",
+   "Author": "Andrew Rathbun",
+   "Comment": "Internet Explorer Registry artifacts",
+   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\ProtocolExecute\\*\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -1279,14 +1319,6 @@
    "Author": "Andrew Rathbun",
    "Comment": "Internet Explorer Registry artifacts",
    "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Main\\WindowsSearch\\**",
-   "Root": "HKEY_USERS"
-  },
-  {
-   "Description": "Internet Explorer",
-   "Category": "Web Browsers",
-   "Author": "Andrew Rathbun",
-   "Comment": "Internet Explorer Registry artifacts",
-   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Main\\WindowsSearch",
    "Root": "HKEY_USERS"
   },
   {
@@ -1310,7 +1342,7 @@
    "Category": "Installed Software",
    "Author": "Andrew Rathbun",
    "Comment": "Tracks programs associated with file extensions",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FileExts",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FileExts\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -1318,7 +1350,7 @@
    "Category": "Installed Software",
    "Author": "Andrew Rathbun",
    "Comment": "Displays installed software",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\Uninstall",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\Uninstall\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -1326,7 +1358,7 @@
    "Category": "Installed Software",
    "Author": "Andrew Rathbun",
    "Comment": "Displays installed software",
-   "Glob": "WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall",
+   "Glob": "WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -1334,7 +1366,7 @@
    "Category": "Installed Software",
    "Author": "Andrew Rathbun",
    "Comment": "Displays installed software",
-   "Glob": "*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall",
+   "Glob": "*\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -1342,7 +1374,7 @@
    "Category": "Installed Software",
    "Author": "Andrew Rathbun",
    "Comment": "Displays all installed software packages",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\Installer\\UserData\\*\\Products",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\Installer\\UserData\\*\\Products\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -1350,7 +1382,7 @@
    "Category": "Installed Software",
    "Author": "Andrew Rathbun",
    "Comment": "Displays all Windows applications installed on this system",
-   "Glob": "*\\Software\\ClassesLocal Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\Repository",
+   "Glob": "*\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\AppModel\\Repository\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -1478,7 +1510,7 @@
    "Category": "Threat Hunting",
    "Author": "Andrew Rathbun",
    "Comment": "Exefile hijack shows e.g. path to a binary",
-   "Glob": "*\\Software\\ClassesExefile\\Shell\\Open\\Command\\@",
+   "Glob": "*\\Software\\Classes\\Exefile\\Shell\\Open\\Command\\@",
    "Root": "HKEY_USERS"
   },
   {
@@ -1564,7 +1596,7 @@
    "Category": "Threat Hunting",
    "Author": "Andrew Rathbun",
    "Comment": "Cobalt Strike Reflection Attack - Lockbit 2.0",
-   "Glob": "Microsoft\\PowerShell\\info",
+   "Glob": "Microsoft\\PowerShell\\info\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -1649,13 +1681,6 @@
    "Comment": "Displays the connections made by MS Office - IOCs found here for CVE-2022-30190",
    "Glob": "*\\Software\\Microsoft\\Office\\*\\Common\\Internet\\Server Cache\\**",
    "Root": "HKEY_USERS"
-  },
-  {
-   "Description": "Select ControlSet",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "Select",
-   "Root": "HKEY_LOCAL_MACHINE\\System"
   },
   {
    "Description": "ServiceControlManagerExtension",
@@ -1808,14 +1833,14 @@
    "Description": "Session Manager KnownDLLs",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "ControlSet*\\Control\\Session Manager\\KnownDLLs",
+   "Glob": "ControlSet*\\Control\\Session Manager\\KnownDLLs\\*",
    "Root": "HKEY_LOCAL_MACHINE\\System"
   },
   {
    "Description": "Session Manager SubSystems",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "ControlSet*\\Control\\Session Manager\\SubSystems",
+   "Glob": "ControlSet*\\Control\\Session Manager\\SubSystems\\*",
    "Root": "HKEY_LOCAL_MACHINE\\System"
   },
   {
@@ -1829,7 +1854,7 @@
    "Description": "Terminal Server WinStations RDP-Tcp",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "ControlSet*\\Control\\Terminal Server\\WinStations\\RDP-Tcp\\TSMMRemotingAllowedApps",
+   "Glob": "ControlSet*\\Control\\Terminal Server\\WinStations\\RDP-Tcp\\TSMMRemotingAllowedApps\\*",
    "Root": "HKEY_LOCAL_MACHINE\\System"
   },
   {
@@ -2025,7 +2050,7 @@
    "Description": "ShellEX IconHandler",
    "Category": "ASEP Classes",
    "Author": "Troy Larson",
-   "Glob": "Classes\\*\\ShellEX\\IconHandler",
+   "Glob": "Classes\\*\\ShellEX\\IconHandler\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2039,7 +2064,7 @@
    "Description": "CLSID PersistentHandler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Classes\\CLSID\\*\\PersistentHandler",
+   "Glob": "Classes\\CLSID\\*\\PersistentHandler\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2242,7 +2267,7 @@
    "Description": "Wow6432 ShellEX IconHandler",
    "Category": "ASEP Classes",
    "Author": "Troy Larson",
-   "Glob": "Classes\\Wow6432Node\\*\\ShellEX\\IconHandler",
+   "Glob": "Classes\\Wow6432Node\\*\\ShellEX\\IconHandler\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2256,7 +2281,7 @@
    "Description": "Wow6432 CLSID PersistentHandler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Classes\\Wow6432Node\\CLSID\\*\\PersistentHandler",
+   "Glob": "Classes\\Wow6432Node\\CLSID\\*\\PersistentHandler\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2445,28 +2470,28 @@
    "Description": "Internet Explorer Toolbar",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Internet Explorer\\Toolbar",
+   "Glob": "Microsoft\\Internet Explorer\\Toolbar\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Internet Explorer Toolbar ShellBrowser",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Internet Explorer\\Toolbar\\ShellBrowser",
+   "Glob": "Microsoft\\Internet Explorer\\Toolbar\\ShellBrowser\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Internet Explorer Toolbar WebBrowser",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Internet Explorer\\Toolbar\\WebBrowser",
+   "Glob": "Microsoft\\Internet Explorer\\Toolbar\\WebBrowser\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Internet Explorer URLSearchHooks",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Internet Explorer\\URLSearchHooks",
+   "Glob": "Microsoft\\Internet Explorer\\URLSearchHooks\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2536,7 +2561,7 @@
    "Description": "Explorer SharedTaskScheduler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\Explorer\\SharedTaskScheduler",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\Explorer\\SharedTaskScheduler\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2592,7 +2617,7 @@
    "Description": "Explorer Run",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer\\Run",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer\\Run\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2617,66 +2642,52 @@
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
-   "Description": "Run",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\Run",
-   "Root": "HKEY_LOCAL_MACHINE\\Software"
-  },
-  {
-   "Description": "RunOnce",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\Runonce",
-   "Root": "HKEY_LOCAL_MACHINE\\Software"
-  },
-  {
    "Description": "RunOnce Setup",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\Runonce\\Setup",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\Runonce\\Setup\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "RunOnceEx",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\RunOnceEx",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\RunOnceEx\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "RunServices",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\RunServices",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\RunServices\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "RunServicesOnce",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\RunServicesOnce",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\RunServicesOnce\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "SharedDLLs",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\Shareddlls",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\Shareddlls\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Shell Extensions Approved",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\Shell Extensions\\Approved",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\Shell Extensions\\Approved\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "ShellServiceObjectDelayLoad",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows\\CurrentVersion\\ShellServiceObjectDelayLoad",
+   "Glob": "Microsoft\\Windows\\CurrentVersion\\ShellServiceObjectDelayLoad\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2718,14 +2729,14 @@
    "Description": "Drivers",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Drivers",
+   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Drivers\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Drivers32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Drivers32",
+   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Drivers32\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2802,21 +2813,21 @@
    "Description": "Microsoft Windows NT Terminal Server Run",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Microsoft Windows NT Terminal Server Runonce",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Runonce",
+   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Runonce\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Microsoft Windows NT Terminal Server Runonceex",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Runonceex",
+   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Runonceex\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -2915,7 +2926,7 @@
    "Description": "Winlogon AlternateShells AvailableShells",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\AlternateShells\\AvailableShells",
+   "Glob": "Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\AlternateShells\\AvailableShells\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -3062,28 +3073,28 @@
    "Description": "Wow6432 IE Toolbar",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Internet Explorer\\Toolbar",
+   "Glob": "Wow6432Node\\Microsoft\\Internet Explorer\\Toolbar\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 IE Toolbar ShellBrowser",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Internet Explorer\\Toolbar\\ShellBrowser",
+   "Glob": "Wow6432Node\\Microsoft\\Internet Explorer\\Toolbar\\ShellBrowser\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 IE Toolbar WebBrowser",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Internet Explorer\\Toolbar\\WebBrowser",
+   "Glob": "Wow6432Node\\Microsoft\\Internet Explorer\\Toolbar\\WebBrowser\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 IE URLSearchHooks",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Internet Explorer\\URLSearchHooks",
+   "Glob": "Wow6432Node\\Microsoft\\Internet Explorer\\URLSearchHooks\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -3153,7 +3164,7 @@
    "Description": "Wow6432 Explorer SharedTaskScheduler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Explorer\\SharedTaskScheduler",
+   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Explorer\\SharedTaskScheduler\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -3192,66 +3203,52 @@
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
-   "Description": "Wow6432 Run",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Run",
-   "Root": "HKEY_LOCAL_MACHINE\\Software"
-  },
-  {
-   "Description": "Wow6432 RunOnce",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Runonce",
-   "Root": "HKEY_LOCAL_MACHINE\\Software"
-  },
-  {
    "Description": "Wow6432 RunOnce Setup",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Runonce\\Setup",
+   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Runonce\\Setup\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 RunOnceEx",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunOnceEx",
+   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunOnceEx\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 RunServices",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunServices",
+   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunServices\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 RunServicesOnce",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunServicesOnce",
+   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunServicesOnce\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 SharedDLLs",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Shareddlls",
+   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Shareddlls\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 Shell Extensions Approved",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Shell Extensions\\Approved",
+   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Shell Extensions\\Approved\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 ShellServiceObjectDelayLoad",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\ShellServiceObjectDelayLoad",
+   "Glob": "Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\ShellServiceObjectDelayLoad\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -3293,14 +3290,14 @@
    "Description": "Wow6432 Drivers",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Drivers",
+   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Drivers\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 Drivers32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Drivers32",
+   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Drivers32\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -3377,21 +3374,21 @@
    "Description": "Wow6432 Microsoft Windows NT Terminal Server Run",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 Microsoft Windows NT Terminal Server Runonce",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Runonce",
+   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Runonce\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
    "Description": "Wow6432 Microsoft Windows NT Terminal Server Runonceex",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Runonceex",
+   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\install\\Software\\Microsoft\\Windows\\CurrentVersion\\Runonceex\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -3490,7 +3487,7 @@
    "Description": "Wow6432 Winlogon AlternateShells AvailableShells",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\AlternateShells\\AvailableShells",
+   "Glob": "Wow6432Node\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\AlternateShells\\AvailableShells\\*",
    "Root": "HKEY_LOCAL_MACHINE\\Software"
   },
   {
@@ -3567,7 +3564,7 @@
    "Description": "IE Approved Extensions",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Approved Extensions",
+   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Approved Extensions\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -3623,28 +3620,21 @@
    "Description": "IE Toolbar ShellBrowser",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Toolbar\\ShellBrowser",
+   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Toolbar\\ShellBrowser\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "IE Toolbar WebBrowser",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Toolbar\\WebBrowser",
+   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\Toolbar\\WebBrowser\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "IE URLSearchHooks",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\URLSearchHooks",
-   "Root": "HKEY_USERS"
-  },
-  {
-   "Description": "Office Addins",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Office\\*\\Addins",
+   "Glob": "*\\Software\\Microsoft\\Internet Explorer\\URLSearchHooks\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -3652,6 +3642,13 @@
    "Category": "ASEP",
    "Author": "Troy Larson",
    "Glob": "*\\Software\\Microsoft\\Office\\*\\Addins\\*",
+   "Root": "HKEY_USERS"
+  },
+  {
+   "Description": "Office Addins",
+   "Category": "ASEP",
+   "Author": "Troy Larson",
+   "Glob": "*\\Software\\Microsoft\\Office\\*\\Addins\\*\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -3847,7 +3844,7 @@
    "Description": "Policies Explorer Run",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer\\Run",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer\\Run\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -3865,38 +3862,24 @@
    "Root": "HKEY_USERS"
   },
   {
-   "Description": "Run",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
-   "Root": "HKEY_USERS"
-  },
-  {
-   "Description": "RunOnce",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
-   "Root": "HKEY_USERS"
-  },
-  {
    "Description": "RunOnceEx",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnceEx",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnceEx\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "RunServices",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\RunServices",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\RunServices\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "RunServicesOnce",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\RunServicesOnce",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\RunServicesOnce\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -3917,35 +3900,35 @@
    "Description": "Drivers",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\drivers",
+   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\drivers\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Drivers32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\drivers32",
+   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\drivers32\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Terminal Server Run",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\Install\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\Install\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Terminal Server RunOnce",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\Install\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\Install\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Terminal Server RunOnceEx",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\Install\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnceEx",
+   "Glob": "*\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Terminal Server\\Install\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnceEx\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -4064,21 +4047,14 @@
    "Description": "Wow6432 Internet Explorer Explorer Bars",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Internet Explorer\\Explorer Bars",
+   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Internet Explorer\\Explorer Bars\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Wow6432 Internet Explorer Extension",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Internet Explorer\\Extension",
-   "Root": "HKEY_USERS"
-  },
-  {
-   "Description": "WOW6432Node Office Addins",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Office\\*\\Addins",
+   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Internet Explorer\\Extension\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -4086,6 +4062,13 @@
    "Category": "ASEP",
    "Author": "Troy Larson",
    "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Office\\*\\Addins\\*",
+   "Root": "HKEY_USERS"
+  },
+  {
+   "Description": "WOW6432Node Office Addins",
+   "Category": "ASEP",
+   "Author": "Troy Larson",
+   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Office\\*\\Addins\\*\\*",
    "Root": "HKEY_USERS"
   },
   {
@@ -4099,280 +4082,266 @@
    "Description": "WOW6432Node Run",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Run",
+   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\Run\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "WOW6432Node RunOnce",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+   "Glob": "*\\Software\\Wow6432Node\\Microsoft\\Windows\\CurrentVersion\\RunOnce\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": ".cmd",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes.cmd\\@",
+   "Glob": "*\\Software\\Classes\\.cmd\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": ".cmd PersistentHandler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes.cmd\\PersistentHandler\\@",
+   "Glob": "*\\Software\\Classes\\.cmd\\PersistentHandler\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": ".exe",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes.exe\\@",
+   "Glob": "*\\Software\\Classes\\.exe\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": ".exe PersistentHandler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes.exe\\PersistentHandler\\@",
+   "Glob": "*\\Software\\Classes\\.exe\\PersistentHandler\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "cmdfile",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classescmdfile\\@",
+   "Glob": "*\\Software\\Classes\\cmdfile\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "exefile",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classesexefile\\@",
+   "Glob": "*\\Software\\Classes\\exefile\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Htmlfile Open",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesHtmlfile\\Shell\\Open\\Command\\@",
+   "Glob": "*\\Software\\Classes\\Htmlfile\\Shell\\Open\\Command\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "ShellEx ColumnHandlers",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes*\\ShellEx\\ColumnHandlers\\@",
+   "Glob": "*\\Software\\Classes\\*\\ShellEx\\ColumnHandlers\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "ShellEx ContextMenuHandlers",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes*\\ShellEx\\ContextMenuHandlers\\@",
+   "Glob": "*\\Software\\Classes\\*\\ShellEx\\ContextMenuHandlers\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "ShellEx CopyHookHandlers",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes*\\ShellEx\\CopyHookHandlers\\@",
+   "Glob": "*\\Software\\Classes\\*\\ShellEx\\CopyHookHandlers\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "ShellEx DragDropHandlers",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes*\\ShellEx\\DragDropHandlers\\@",
+   "Glob": "*\\Software\\Classes\\*\\ShellEx\\DragDropHandlers\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "ShellEx ExtShellFolderViews",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes*\\ShellEx\\ExtShellFolderViews\\@",
+   "Glob": "*\\Software\\Classes\\*\\ShellEx\\ExtShellFolderViews\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "ShellEx PropertySheetHandlers",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\Classes*\\ShellEx\\PropertySheetHandlers\\@",
+   "Glob": "*\\Software\\Classes\\*\\ShellEx\\PropertySheetHandlers\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Directory Background ContextMenuHandlers",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesDirectory\\Background\\ShellEx\\ContextMenuHandlers\\@",
+   "Glob": "*\\Software\\Classes\\Directory\\Background\\ShellEx\\ContextMenuHandlers\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "CLSID LocalServer32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesCLSID\\*\\LocalServer32\\@",
+   "Glob": "*\\Software\\Classes\\CLSID\\*\\LocalServer32\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "CLSID LocalServer32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesCLSID\\*\\LocalServer32\\Assembly",
+   "Glob": "*\\Software\\Classes\\CLSID\\*\\LocalServer32\\Assembly",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "CLSID PersistentHandler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesCLSID\\*\\PersistentHandler",
+   "Glob": "*\\Software\\Classes\\CLSID\\*\\PersistentHandler\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "CLSID TypeLib",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesCLSID\\*\\TypeLib\\@",
+   "Glob": "*\\Software\\Classes\\CLSID\\*\\TypeLib\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "CLSID Instance CLSID",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesCLSID\\*\\Instance\\**\\CLSID",
+   "Glob": "*\\Software\\Classes\\CLSID\\*\\Instance\\**\\CLSID",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "CLSID Instance FriendlyName",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesCLSID\\*\\Instance\\**\\FriendlyName",
+   "Glob": "*\\Software\\Classes\\CLSID\\*\\Instance\\**\\FriendlyName",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Interface ProxyStubClsid32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesInterface\\*\\ProxyStubClsid32\\@",
+   "Glob": "*\\Software\\Classes\\Interface\\*\\ProxyStubClsid32\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Protocols CLSID",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesProtocols\\Filter\\*\\CLSID",
+   "Glob": "*\\Software\\Classes\\Protocols\\Filter\\*\\CLSID",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Protocols Handler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesProtocols\\Handler\\*\\@",
+   "Glob": "*\\Software\\Classes\\Protocols\\Handler\\*\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Protocols Handler CLSID",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesProtocols\\Handler\\*\\CLSID",
+   "Glob": "*\\Software\\Classes\\Protocols\\Handler\\*\\CLSID",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Protocols Name-Space Handler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesProtocols\\Name-Space Handler\\*\\**\\@",
+   "Glob": "*\\Software\\Classes\\Protocols\\Name-Space Handler\\*\\**\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "ProtocolsName-Space Handler CLSID",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesProtocols\\Name-Space Handler\\*\\**\\CLSID",
+   "Glob": "*\\Software\\Classes\\Protocols\\Name-Space Handler\\*\\**\\CLSID",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "TypeLib",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesTypeLib\\*\\*\\@",
-   "Root": "HKEY_USERS"
-  },
-  {
-   "Description": "TypeLib Win32",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesTypeLib\\*\\*\\*\\win32\\**\\@",
+   "Glob": "*\\Software\\Classes\\TypeLib\\*\\*\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "TypeLib Win64",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesTypeLib?*\\*\\*\\win64\\**\\@",
+   "Glob": "*\\Software\\Classes\\TypeLib?*\\*\\*\\win64\\**\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Wow6432Node CLSID InprocServer32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesWow6432Node\\CLSID\\*\\InprocServer32\\@",
-   "Root": "HKEY_USERS"
-  },
-  {
-   "Description": "Wow6432Node CLSID InprocServer32",
-   "Category": "ASEP",
-   "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesWow6432Node\\CLSID\\*\\InprocServer32\\Assembly",
+   "Glob": "*\\Software\\Classes\\Wow6432Node\\CLSID\\*\\InprocServer32\\Assembly",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Wow6432Node CLSID LocalServer32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesWow6432Node\\CLSID\\*\\LocalServer32\\@",
+   "Glob": "*\\Software\\Classes\\Wow6432Node\\CLSID\\*\\LocalServer32\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Wow6432Node CLSID LocalServer32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesWow6432Node\\CLSID\\*\\LocalServer32\\Assembly",
+   "Glob": "*\\Software\\Classes\\Wow6432Node\\CLSID\\*\\LocalServer32\\Assembly",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Wow6432Node CLSID PersistentHandler",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesWow6432Node\\CLSID\\*\\PersistentHandler",
+   "Glob": "*\\Software\\Classes\\Wow6432Node\\CLSID\\*\\PersistentHandler\\*",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Wow6432Node CLSID TypeLib",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesWow6432Node\\CLSID\\*\\TypeLib\\@",
+   "Glob": "*\\Software\\Classes\\Wow6432Node\\CLSID\\*\\TypeLib\\@",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Wow6432Node CLSID Instance CLSID",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesWow6432Node\\CLSID\\*\\Instance\\**\\CLSID",
+   "Glob": "*\\Software\\Classes\\Wow6432Node\\CLSID\\*\\Instance\\**\\CLSID",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Wow6432Node CLSID Instance FriendlyName",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesWow6432Node\\CLSID\\*\\Instance\\**\\FriendlyName",
+   "Glob": "*\\Software\\Classes\\Wow6432Node\\CLSID\\*\\Instance\\**\\FriendlyName",
    "Root": "HKEY_USERS"
   },
   {
    "Description": "Wow6432Node Interface ProxyStubClsid32",
    "Category": "ASEP",
    "Author": "Troy Larson",
-   "Glob": "*\\Software\\ClassesWow6432Node\\Interface\\*\\ProxyStubClsid32\\@",
+   "Glob": "*\\Software\\Classes\\Wow6432Node\\Interface\\*\\ProxyStubClsid32\\@",
    "Root": "HKEY_USERS"
   },
   {
@@ -4764,11 +4733,27 @@
    "Filter": "x=\u003etrue"
   },
   {
+   "Description": "LSA Protection: Displays the RunAsPPL (LSA Protected Process Light) configuration",
+   "Category": "System Info",
+   "Glob": "ControlSet*\\Control\\Lsa",
+   "Root": "HKEY_LOCAL_MACHINE\\System",
+   "Details": "x=\u003eFetchKeyValuesWithRegex(OSPath=x.OSPath, Regex=\"RunAsPPL|RunAsPPLBoot\")\n",
+   "Filter": "x=\u003etrue"
+  },
+  {
    "Description": "LogonUI: Displays the last logged users",
    "Category": "System Info",
    "Glob": "Microsoft\\Windows\\CurrentVersion\\Authentication\\LogonUI",
    "Root": "HKEY_LOCAL_MACHINE\\Software",
    "Details": "x=\u003eFetchKeyValuesWithRegex(OSPath=x.OSPath, Regex=\"LastLoggedOnUser|LastLoggedOnSAMUser|LastLoggedOnDisplayName|SelectedUserSID|LastLoggedOnUserSID\") + dict(AllValues=FetchKeyValues(OSPath=x.OSPath))\n",
+   "Filter": "x=\u003etrue"
+  },
+  {
+   "Description": "WDigest: Displays whether WDigest credential caching (UseLogonCredential) is enabled",
+   "Category": "System Info",
+   "Glob": "ControlSet*\\Control\\SecurityProviders\\WDigest",
+   "Root": "HKEY_LOCAL_MACHINE\\System",
+   "Details": "x=\u003eFetchKeyValuesWithRegex(OSPath=x.OSPath, Regex=\"UseLogonCredential\")\n",
    "Filter": "x=\u003etrue"
   },
   {
