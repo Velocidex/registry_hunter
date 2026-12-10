@@ -16,7 +16,7 @@ required_permissions:
 sources:
 {{- range .Rules }}
 {{- if .Query }}
-- name: {{ .Description }}
+- name: {{ .Description | Sanitize }}
   query: |
 {{ Indent .Query 4 }}
 {{- end -}}

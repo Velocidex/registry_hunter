@@ -4863,10 +4863,7 @@
    "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\CIDSizeMRU",
    "Root": "HKEY_USERS",
    "Details": "x=\u003edict(MRU=CalculateMRUEx(OSPath=x.OSPath).value)\n",
-   "Filter": "x=\u003eIsDir",
-   "Preamble": [
-    "LET MRUProfile \u003c= '''\n[[\"Header\", 0, [\n   [\"Array\", 0, \"Array\", {\n      \"count\": 500,\n      \"sentinel\": \"x=\u003eNOT x\",\n      \"type\": \"int32\"\n    }]\n]]]\n'''\n\nLET CalculateMRUEx(OSPath) = SELECT split(string=utf16(string=GetValue(OSPath=OSPath + str(str=_value))), sep='\\x00')[0] AS value\nFROM foreach(row=parse_binary(\n       profile=MRUProfile,\n       accessor=\"data\",\n       filename=GetValue(OSPath=OSPath + \"MRUListEx\") || \"\",\n       struct=\"Header\").Array)\nWHERE _value \u003e 0\n"
-   ]
+   "Filter": "x=\u003eIsDir"
   },
   {
    "Description": "Background Activity Moderator (BAM)",
@@ -4928,27 +4925,50 @@
    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
    "Category": "User Activity",
    "Author": "Andrew Rathbun, Mike Cohen",
-   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU",
+   "Comment": "One row per extension subkey (* holds all extensions). MRU is ordered most recent first; Mtime is when the most recent entry was saved.",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\*",
    "Root": "HKEY_USERS",
-   "Details": "x=\u003edict(MRU=CalculateMRUEx(OSPath=x.OSPath).value)\n",
+   "Details": "x=\u003edict(Extension=x.OSPath.Basename,\n        MRU=CalculateMRUExPIDL(OSPath=x.OSPath).value)\n",
    "Filter": "x=\u003eIsDir"
   },
   {
    "Description": "OpenSaveMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
    "Category": "User Activity",
    "Author": "Andrew Rathbun, Mike Cohen",
+   "Comment": "Windows XP and earlier. Subkeys hold one extension each (* holds all extensions); values in the OpenSaveMRU key itself are files without an extension.",
    "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSaveMRU",
    "Root": "HKEY_USERS",
-   "Details": "x=\u003edict(MRU=CalculateMRUEx(OSPath=x.OSPath).value)\n",
+   "Details": "x=\u003edict(Extension=if(condition=x.OSPath.Basename = \"OpenSaveMRU\",\n                     then=\"(no extension)\", else=x.OSPath.Basename),\n        MRU=CalculateMRU(OSPath=x.OSPath).value)\n",
+   "Filter": "x=\u003eIsDir"
+  },
+  {
+   "Description": "OpenSaveMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+   "Category": "User Activity",
+   "Author": "Andrew Rathbun, Mike Cohen",
+   "Comment": "Windows XP and earlier. Subkeys hold one extension each (* holds all extensions); values in the OpenSaveMRU key itself are files without an extension.",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSaveMRU\\*",
+   "Root": "HKEY_USERS",
+   "Details": "x=\u003edict(Extension=if(condition=x.OSPath.Basename = \"OpenSaveMRU\",\n                     then=\"(no extension)\", else=x.OSPath.Basename),\n        MRU=CalculateMRU(OSPath=x.OSPath).value)\n",
    "Filter": "x=\u003eIsDir"
   },
   {
    "Description": "LastVisitedPidlMRU: Tracks the specific executable used by an application to open the files documented in OpenSavePidlMRU",
    "Category": "User Activity",
    "Author": "Andrew Rathbun, Mike Cohen",
+   "Comment": "MRU lists the executable and the last folder it used, most recent first; Mtime is when the most recent entry was saved.",
    "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\LastVisitedPidlMRU",
    "Root": "HKEY_USERS",
-   "Details": "x=\u003edict(MRU=CalculateMRUEx(OSPath=x.OSPath).value)\n",
+   "Details": "x=\u003edict(MRU=CalculateMRUExExePIDL(OSPath=x.OSPath).value)\n",
+   "Filter": "x=\u003eIsDir"
+  },
+  {
+   "Description": "LastVisitedPidlMRULegacy: Tracks the executable and last folder used by applications with the legacy Open / Save As dialog",
+   "Category": "User Activity",
+   "Author": "Philipp Leu",
+   "Comment": "MRU lists the executable and the last folder it used, most recent first; Mtime is when the most recent entry was saved.",
+   "Glob": "*\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\LastVisitedPidlMRULegacy",
+   "Root": "HKEY_USERS",
+   "Details": "x=\u003edict(MRU=CalculateMRUExExePIDL(OSPath=x.OSPath).value)\n",
    "Filter": "x=\u003eIsDir"
   },
   {
