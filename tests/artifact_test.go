@@ -323,6 +323,7 @@ func (self *RegistryHunterTestSuite) TestArtifact() {
 			"artifacts", "collect", test.Artifact, "--format", "jsonl",
 			"--args", "RootDrive=" + RootDrive,
 			"--args", `RemappingStrategy=Raw Hives`,
+			"--args", "TrustedPathRegex=.+",
 			"--args", "RuleFilter=" + test.RuleFilter,
 		}
 		fmt.Printf("Testing %v\nRunning command %v\n", test.Name, cmdline)
