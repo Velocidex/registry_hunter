@@ -139,6 +139,14 @@ func (self *RECmdConverter) ParseYaml(data, path string) error {
 		// This is not always specified
 		if key.ValueName != "" {
 			rule.Glob += "\\" + escapeQuotes(filterValue(key.ValueName))
+		} else if !key.Recursive && key.Filter == "" {
+			// No ValueName means all values of the key. A trailing
+			// wildcard also keeps the values of the parent key.
+			if strings.HasSuffix(rule.Glob, "\\*") {
+				rule.Glob = strings.TrimSuffix(rule.Glob, "*") + "{*,*\\*}"
+			} else {
+				rule.Glob += "\\*"
+			}
 		}
 
 		rule.Glob = strings.TrimPrefix(rule.Glob, "\\")
@@ -219,7 +227,7 @@ func mapHive(name string, rule *config.RegistryRule) error {
 	case "USRCLASS":
 		// Rely on mapping C:\Users\*\UserClass.Dat
 		rule.Root = "HKEY_USERS"
-		rule.Glob = "*\\Software\\Classes"
+		rule.Glob = "*\\Software\\Classes\\"
 
 		// The BCD hive file is usually located in the boot partition
 		// so we can not remap the raw map. We need to rely on the API

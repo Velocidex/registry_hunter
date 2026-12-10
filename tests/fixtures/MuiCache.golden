@@ -1,0 +1,352 @@
+[
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\LangID",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "CQQAAA=="
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\PROGRA~2\\MICROS~4\\OPTION~1\\MSOO.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Microsoft Office"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Adobe\\Reader 10.0\\Reader\\AcroRd32.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Adobe Reader "
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Common Files\\microsoft shared\\virtualization handler\\cvh.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Microsoft Office Client Virtualization Handler"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\HMA! Pro VPN\\bin\\HMA! Pro VPN.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "HMA! Pro VPN"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Firefox"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Nero\\Nero 10\\Nero Express\\NeroExpress.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Nero Express"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Nero\\Nero 10\\Nero StartSmart\\NeroStartSmart.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Nero StartSmart 10 Application"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Skype\\Phone\\Skype.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Skype "
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\VideoLAN\\VLC\\vlc.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "VLC media player"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\WinRAR\\WinRAR.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "WinRAR archiver"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Windows Live\\Photo Gallery\\MovieMaker.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Windows Live Movie Maker"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Windows Live\\Photo Gallery\\WLXPhotoGallery.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Windows Live Photo Gallery"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Windows Media Player\\wmplayer.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Windows Media Player"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Windows Photo Viewer\\PhotoViewer.dll\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Windows Photo Viewer"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\Yahoo!\\Messenger\\YahooMessenger.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Yahoo! Messenger"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files (x86)\\uTorrent\\uTorrent.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "µTorrent"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files\\Adobe\\Adobe Photoshop CS5.1 (64 Bit)\\Photoshop.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Adobe Photoshop CS5.1"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files\\Internet Explorer\\iexplore.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Internet Explorer"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files\\Windows NT\\Accessories\\WORDPAD.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "WordPad"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Program Files\\Windows Photo Viewer\\PhotoViewer.dll\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Windows Photo Viewer"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Users\\temp computer\\AppData\\Roaming\\mjusbsp\\magicJackLoader.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "magicJack Loader Component"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Users\\temp computer\\Desktop\\Lexmark_Universal_v2_UD1_Installation_Package.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Lexmark_Universal_v2_UD1_Installation_Package"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Users\\temp computer\\Desktop\\iMGSRC Photo Uploader.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "iMGSRC Photo Uploader"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Windows\\Explorer.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Windows Explorer"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Windows\\System32\\isoburn.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Windows Disc Image Burner"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Windows\\eHome\\ehshell.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Windows Media Center"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Windows\\system32\\NOTEPAD.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Notepad"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Windows\\system32\\WFS.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Microsoft  Windows Fax and Scan"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"C:\\Windows\\system32\\mspaint.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Paint"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"N:\\~~Stock Photos~~\\Adobe Acrobat XI Pro 11.0.0 Multilanguage (Cracked dll ) [ChingLiu]\\PPPPPPPPP\\Acrobat\\Acrobat.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Adobe Acrobat "
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"N:\\~~Stock Photos~~\\AdobeTool.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "AdobeTool"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"N:\\~~Stock Photos~~\\EPSViewer\\EPSViewer.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "EPS Viewer"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%SFT_MNT%\\140066.enu\\Office14\\MSOSYNC.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "MSOSYNC 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%SFT_MNT%\\140066.enu\\Office14\\ONENOTEM.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "ONENOTEM 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%commonprogramfiles%\\microsoft shared\\virtualization handler\\MapiServer.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Simple MAPI Proxy Server 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%commonprogramfiles%\\microsoft shared\\virtualization handler\\OfficeVirt.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "OfficeVirt 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%commonprogramfiles%\\microsoft shared\\virtualization handler\\VirtualOWSSuppManager.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Virtual OWSSupp Manager 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%commonprogramfiles%\\microsoft shared\\virtualization handler\\VirtualSearchHost.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Virtual Search Host 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%systemDrive%\\oasys\\shared\\ClrTestHost.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "ClrTestHost_MotifHost14 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%systemDrive%\\oasys\\shared\\ClrTestHost_x86.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "ClrTestHost_MotifHost14_x86 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%systemroot%\\system32\\rundll32.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "VSTO Deployment Manifest 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%windir%\\system32\\Control.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Mail Control Panel 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\%windir%\\system32\\cmd.exe\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Virtual Command Shell 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\140066.enu\\Office14\\EXCELC.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Microsoft Excel Starter 2010 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\140066.enu\\Office14\\MOMM.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Microsoft Office Starter To-Go Device Manager 2010 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\140066.enu\\Office14\\MSOUC.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Microsoft Office 2010 Upload Center 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\140066.enu\\Office14\\MSTORE.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Microsoft Clip Organizer 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\140066.enu\\Office14\\OIS.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Microsoft Office Picture Manager 9014006604090000"
+  },
+  {
+    "Description": "MuiCache (Vista+)",
+    "Category": "Program Execution",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\"Q:\\140066.enu\\Office14\\WINWORDC.EXE\"",
+    "Mtime": "2014-03-03T23:22:29Z",
+    "Details": "Microsoft Word Starter 2010 9014006604090000"
+  }
+]
