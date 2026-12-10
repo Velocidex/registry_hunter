@@ -211,9 +211,9 @@ export: |
     else=MaybeUpload(OSPath=OSPath, Details=MaybeBinary(
       OSPath=OSPath,
       Details=MaybeHash(OSPath=OSPath,
-           Details=dict(filename=OSPath, Stat=OSPath &&
+           Details=dict(Stat=OSPath &&
               log(message="Checking file %v", args=OSPath, dedup= -1) &&
-              stat(filename=OSPath))))))
+              (stat(filename=OSPath) || dict(FullPath=OSPath)))))))
 
     LET GetDetails(OSPath) = cache(period=10000,
        func= _GetDetails(OSPath=pathspec(parse=OSPath, path_type="windows")),
@@ -414,24 +414,34 @@ export: |
             _log_array(Message="Using Raw Hives Mapping"),
     else=log(message="Unsupported remapping strategy %v", args=RemappingStrategy))))
 
+    // Put this before the preamble to allow rules to extend this
+    LET _ExpandedTransforms <= dict(
+        `^\\\\SystemRoot\\\\`="%SystemRoot%\\",
+        `^system32\\\\`="%SystemRoot%\\System32\\",
+        `^sysvol\\\\`="%SystemRoot%\\",
+        `^c:`="C:",
+        `^"(.+)"$`="\\$1"
+    )
+
+    LET _QuoteCommandLine <= dict(
+        `^C:\\\\Program Files[^\\\\]*\\\\[^ ]+`='"$0"',
+        `^%[^ ]+%[^ ]+`='"$0"',
+        `^{.+}.+`="\\$0"
+    )
+
+    // Extract the binary from the command line
+    LET ExpandPathFromCommand(Path) = ExpandPath(Path=
+    commandline_split(command=regex_transform(source=Path, map=_QuoteCommandLine))[0])
+
+    LET ExpandPath(Path) = regex_transform(
+    map=_ExpandedTransforms,
+    source=regex_transform(
+       source=lowcase(string=Path), map=_ExpandedTransforms))
+
 {{ .Preamble }}
 
     -- This contains the queries for Full Query Rules - they skip the glob and just run arbitrary VQL.
     LET FullQueries <= parse_json_array(data=gunzip(string=base64decode(string="{{ .QueriesJSON }}")))
-
-    LET _ExpandedTransforms <= dict(
-        `^\\\\SystemRoot\\\\`="%SystemRoot%\\",
-        `^system32\\\\`="%SystemRoot%\\System32\\",
-        `^{.+}.+`="\\$0",
-        `^C:\\\\Program Files[^\\\\]*\\\\[^ ]+`='"$0"',
-        `^%[^ ]+%[^ ]+`='"$0"',
-        `^c:`="C:"
-      )
-
-    // Extract the binary from the command line
-    LET ExpandPath(Path) = commandline_split(
-    command=expand(path=regex_transform(source=lowcase(string=Path),
-      map=_ExpandedTransforms)))[0]
 
 sources:
 - name: Remapping

@@ -27,7 +27,7 @@ const (
 	reghiveTestDirectory = "./test_files/C/"
 
 	// Use this for now until the next official release
-	velociraptorBinaryURL  = "https://github.com/Velocidex/velociraptor/releases/download/v0.74/velociraptor-v0.74.3-linux-amd64-musl"
+	velociraptorBinaryURL  = "https://github.com/Velocidex/velociraptor/releases/download/v0.76/velociraptor-v0.76.5-linux-amd64-musl"
 	velociraptorBinaryPath = "./velociraptor"
 
 	// The produced artifact
@@ -323,6 +323,7 @@ func (self *RegistryHunterTestSuite) TestArtifact() {
 			"artifacts", "collect", test.Artifact, "--format", "jsonl",
 			"--args", "RootDrive=" + RootDrive,
 			"--args", `RemappingStrategy=Raw Hives`,
+			"--args", "TrustedPathRegex=.+",
 			"--args", "RuleFilter=" + test.RuleFilter,
 		}
 		fmt.Printf("Testing %v\nRunning command %v\n", test.Name, cmdline)

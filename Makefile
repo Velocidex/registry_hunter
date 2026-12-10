@@ -28,3 +28,6 @@ verify: build artifact
 
 test_update:
 	cd tests && make test_update
+
+golden:
+	cd tests && make golden

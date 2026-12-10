@@ -1,2 +1,4 @@
 reghunter
 output/
+tests/test_cases/datastore/
+docs/resources/_gen/

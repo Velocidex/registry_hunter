@@ -380,7 +380,7 @@ Rules:
     x=>dict(Application=x.OSPath[3],
             Key=OSPath,
             Command=GetValue(OSPath=OSPath)) +
-            GetDetails(OSPath=ExpandPath(Path=GetValue(OSPath=OSPath)))
+            GetDetails(OSPath=ExpandPathFromCommand(Path=GetValue(OSPath=OSPath)))
 
 - Description: Automount settings
   Reference: |

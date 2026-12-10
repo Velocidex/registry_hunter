@@ -23,8 +23,9 @@
           "Arguments": "start pushtoinstall registration",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\sc.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\sc.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -69,8 +70,9 @@
           "Arguments": "-upload",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\wermgr.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\wermgr.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -201,8 +203,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\speech_onecore\\common\\speechmodeldownload.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\speech_onecore\\common\\speechmodeldownload.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -288,8 +291,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\appidcertstorecheck.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\appidcertstorecheck.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -379,8 +383,9 @@
           "Arguments": "UserCxt",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\devicecensus.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\devicecensus.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -427,8 +432,9 @@
           "Arguments": "%windir%\\system32\\Windows.StateRepositoryClient.dll,StateRepositoryDoMaintenanceTasks",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -475,8 +481,9 @@
           "Arguments": "start pushtoinstall login",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\sc.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\sc.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -521,8 +528,9 @@
           "Arguments": "StartScan",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\usoclient.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\usoclient.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -571,8 +579,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\wsqmcons.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\wsqmcons.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -664,8 +673,9 @@
           "Arguments": "ReportPolicies",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\usoclient.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\usoclient.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -712,8 +722,9 @@
           "Arguments": "/checkrecovery",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\dsregcmd.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\dsregcmd.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -801,8 +812,9 @@
           "Arguments": "/Work",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\spaceman.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\spaceman.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -891,8 +903,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\servermanagerlauncher.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\servermanagerlauncher.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -940,8 +953,9 @@
           "Arguments": "6",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\drvinst.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\drvinst.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1026,8 +1040,9 @@
           "Arguments": "/disableconfigtask",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\srvinitconfig.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\srvinitconfig.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1074,8 +1089,9 @@
           "Arguments": "-maintenance",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\compattelrunner.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\compattelrunner.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1289,8 +1305,9 @@
           "Arguments": "-IdleTask -TaskName WdCleanup",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "windows",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "%programfiles%\\windows defender\\mpcmdrun.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1415,8 +1432,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\apphostregistrationverifier.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\apphostregistrationverifier.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1505,8 +1523,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\directxdatabaseupdater.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\directxdatabaseupdater.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1550,8 +1569,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\locationnotificationwindows.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\locationnotificationwindows.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1727,8 +1747,9 @@
           "Arguments": "bfe.dll,BfeOnServiceStartTypeChange",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1815,8 +1836,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\appidpolicyconverter.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\appidpolicyconverter.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1864,8 +1886,9 @@
           "Arguments": "-c -h -k -g -$",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\defrag.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\defrag.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -1912,8 +1935,9 @@
           "Arguments": "",
           "WorkingDirectory": "$(Arg1)",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\gathernetworkinfo.vbs",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\gathernetworkinfo.vbs"
+            },
             "ShouldUpload": false
           }
         }
@@ -2003,8 +2027,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\musnotification.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\musnotification.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2173,8 +2198,9 @@
           "Arguments": "SystemCxt",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\devicecensus.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\devicecensus.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2302,8 +2328,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\apphostregistrationverifier.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\apphostregistrationverifier.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2395,8 +2422,9 @@
           "Arguments": "-IdleTask -TaskName WdCacheMaintenance",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "windows",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "%programfiles%\\windows defender\\mpcmdrun.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2480,8 +2508,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\dstokenclean.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\dstokenclean.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2529,8 +2558,9 @@
           "Arguments": "%windir%\\System32\\Windows.SharedPC.AccountManager.dll,StartMaintenance",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2574,8 +2604,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\tzsync.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\tzsync.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2662,8 +2693,9 @@
           "Arguments": "/d /c %systemroot%\\system32\\silcollector.cmd publish",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\cmd.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\cmd.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2751,8 +2783,9 @@
           "Arguments": "Startupscan.dll,SusRunTask",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2842,8 +2875,9 @@
           "Arguments": "start w32time task_started",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\sc.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\sc.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -2973,8 +3007,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\compattelrunner.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\compattelrunner.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3108,8 +3143,9 @@
           "Arguments": "/d acproxy.dll,PerformAutochkOperations",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3156,8 +3192,9 @@
           "Arguments": "Windows.Storage.ApplicationData.dll,CleanupTemporaryState",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3244,8 +3281,9 @@
           "Arguments": "/B /nologo %systemroot%\\system32\\calluxxprovider.vbs $(Arg0) $(Arg1) $(Arg2)",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\cscript.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\cscript.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3418,8 +3456,9 @@
           "Arguments": "/c",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "c:\\program files (x86)\\microsoft\\edgeupdate\\microsoftedgeupdate.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\program files (x86)\\microsoft\\edgeupdate\\microsoftedgeupdate.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3506,8 +3545,9 @@
           "Arguments": "start wuauserv",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\windows\\system32\\sc.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\windows\\system32\\sc.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3554,8 +3594,9 @@
           "Arguments": "StartScan",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\usoclient.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\usoclient.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3599,8 +3640,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\dfdwiz.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\dfdwiz.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3692,8 +3734,9 @@
           "Arguments": "%systemroot%\\system32\\pla.dll,PlaHost \"Server Manager Performance Monitor\" \"$(Arg0)\"",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3742,8 +3785,9 @@
           "Arguments": "/autocleanstoragesense /d %systemdrive%",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\cleanmgr.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\cleanmgr.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -3999,8 +4043,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\spaceagent.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\spaceagent.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -4135,8 +4180,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\lpremove.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\lpremove.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -4182,8 +4228,9 @@
           "Arguments": "config upnphost start= auto",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "sc.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "sc.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -4482,8 +4529,9 @@
           "Arguments": "/d /c %systemroot%\\system32\\silcollector.cmd configure",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\cmd.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\cmd.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -4571,8 +4619,9 @@
           "Arguments": "$(Arg0)",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "bthudtask.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "bthudtask.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -4660,8 +4709,9 @@
           "Arguments": "$(Arg0) $(Arg1) $(Arg2)",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\dsregcmd.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\dsregcmd.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -4707,8 +4757,9 @@
           "Arguments": "-IdleTask -TaskName WdVerification",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "windows",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "%programfiles%\\windows defender\\mpcmdrun.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -4837,8 +4888,9 @@
           "Arguments": "-c -h -g -# -m 8 -i 13500",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\defrag.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\defrag.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -4926,8 +4978,9 @@
           "Arguments": "/ua /installsource scheduler",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "c:\\program files (x86)\\microsoft\\edgeupdate\\microsoftedgeupdate.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\program files (x86)\\microsoft\\edgeupdate\\microsoftedgeupdate.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5017,8 +5070,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\sdndiagnosticstask.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\sdndiagnosticstask.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5108,8 +5162,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\windowsactiondialog.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\windowsactiondialog.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5276,8 +5331,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\securebootencodeuefi.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\securebootencodeuefi.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5449,8 +5505,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\dxgiadaptercache.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\dxgiadaptercache.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5538,8 +5595,9 @@
           "Arguments": "%windir%\\system32\\PcaSvc.dll,PcaPatchSdbTask",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5711,8 +5769,9 @@
           "Arguments": "dfdts.dll,DfdGetDefaultPolicyAndSMART",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5760,8 +5819,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "windows media player\\wmpnscfg.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "%programfiles%\\windows media player\\wmpnscfg.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5850,8 +5910,9 @@
           "Arguments": "-z",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\disksnapshot.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\disksnapshot.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5938,8 +5999,9 @@
           "Arguments": "",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\failover.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\failover.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -5988,8 +6050,9 @@
           "Arguments": "%windir%\\system32\\AppxDeploymentClient.dll,AppxPreStageCleanupRunTask",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\rundll32.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\rundll32.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -6155,8 +6218,9 @@
           "Arguments": "Scan -ScheduleJob",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "windows",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "%programfiles%\\windows defender\\mpcmdrun.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -6281,8 +6345,9 @@
           "Arguments": "%windir% /sysrepair",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\bcdboot.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\bcdboot.exe"
+            },
             "ShouldUpload": false
           }
         }
@@ -6368,8 +6433,9 @@
           "Arguments": "-p -s -o",
           "WorkingDirectory": "",
           "BinaryInfo": {
-            "filename": "C:\\Windows\\system32\\clipup.exe",
-            "Stat": false,
+            "Stat": {
+              "FullPath": "C:\\Windows\\system32\\clipup.exe"
+            },
             "ShouldUpload": false
           }
         }

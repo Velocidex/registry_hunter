@@ -771,7 +771,7 @@ Rules:
   Details: |
     x=>dict(Command=x.Data,
             Type=x.OSPath[-3]) +
-      GetDetails(OSPath=ExpandPath(Path=x.Data))
+      GetDetails(OSPath=ExpandPathFromCommand(Path=x.Data))
 
 
 - Description: Exploit Guards MitigationOptions
