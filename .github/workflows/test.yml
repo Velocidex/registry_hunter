@@ -24,7 +24,7 @@ jobs:
       id: velociraptor
       with:
         repository: velocidex/velociraptor
-        tag: v0.77
+        tag: v0.77.4
         fileName: "velociraptor-v0.77.4-linux-amd64-musl.gz"
         out-file-path: tests
 
