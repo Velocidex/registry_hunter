@@ -149,6 +149,7 @@ required_permissions:
 
 implied_permissions:
 - IMPERSONATION
+- EXECVE
 
 imports:
   # Provides the shell item (PIDL) parser profile used by the ComDlg32 rules.
