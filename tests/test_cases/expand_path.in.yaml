@@ -1,0 +1,2 @@
+Queries:
+  - LET _ <= import(artifact="Windows.Registry.Hunter")

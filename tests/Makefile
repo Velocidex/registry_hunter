@@ -8,3 +8,6 @@ test_update:
 
 clean:
 	rm -rf ./archives/*.7z ./test_files/APTSimulatorVM_RegistryHives_Server2022
+
+golden:
+	./velociraptor golden -v --definitions ../output/ --config ./test_cases/test.config.yaml ./test_cases/
