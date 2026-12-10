@@ -33,6 +33,138 @@ Preamble:
         FROM parse_records_with_regex(accessor="data",
         file=GetValue(OSPath=OSPath + "MRUList") || "", regex="(.)")
 
+  # Calculates MRUListEx keys. MRUListEx is a list of little endian
+  # int32 value names, most recent first, terminated by -1
+  # (0xFFFFFFFF). Note that 0 is a valid value name.
+  - |
+    LET MRUListExProfile <= '''
+    [["Header", 0, [
+       ["Array", 0, "Array", {
+          "count": 500,
+          "sentinel": "x=>x = -1",
+          "type": "int32"
+        }]
+    ]]]
+    '''
+
+    LET MRUListExOrder(OSPath) = SELECT _value AS ValueName,
+           GetValue(OSPath=OSPath + str(str=_value)) AS Data
+    FROM foreach(row=parse_binary(
+           profile=MRUListExProfile,
+           accessor="data",
+           filename=GetValue(OSPath=OSPath + "MRUListEx") || "",
+           struct="Header").Array)
+    WHERE _value >= 0
+
+    -- Values that start with a null terminated UTF-16 string
+    -- (e.g. an executable name).
+    LET CalculateMRUEx(OSPath) = SELECT split(string=utf16(string=Data),
+         sep='\x00')[0] AS value
+    FROM MRUListExOrder(OSPath=OSPath)
+
+  # Decode shell item ID lists (PIDLs) into a path using the
+  # Windows.Forensics.Lnk profile. PIDLProfile must be lazy because
+  # Profile is only defined once the imported artifact's export runs.
+  - |
+    LET _PIDLStructs <= '''
+     ["PIDL", 0, [
+       ["Items", 0, "Array", {
+          "type": "ItemIDList",
+          "count": 100,
+          "sentinel": "x=>x.ItemIDSize = 0"
+       }]
+     ]],
+     ["ExtraItem", 0, [
+       ["Type", 2, "uint8"],
+       ["UriSig", 4, "uint32"],
+       ["DataSig", 6, "uint32"],
+       ["GUID", 14, "GUID"],
+       ["UriName", 24, "String", {
+          "encoding": "utf16",
+          "length": "x=>x.UriNameSize"
+       }],
+       ["UriNameSize", 20, "uint32"],
+       ["Description", 0, "Value", {
+          "value": "x=>if(condition=x.DataSig = 0x23febbee, then=dict(GUID=x.GUID.Value),
+             else=if(condition=x.UriSig = 0xc001b000, then=dict(LongName=x.UriName),
+             else=if(condition=x.Type = 0x1f AND x.DataSig = 0x23a3dfd5,
+                     then=dict(LongName='Search Folder'))))"
+       }]
+     ]],
+    '''
+
+    LET PIDLProfile = regex_replace(source=Profile, re='^\\s*\\[',
+       replace='[' + _PIDLStructs)
+
+    -- Root folder GUIDs commonly seen in ComDlg32 that the Lnk lookup
+    -- table does not resolve. Names follow Registry Explorer.
+    LET _PIDLGUIDs <= dict(
+       `59031A47-3F72-44A7-89C5-5595FE6B30EE`="Shared Documents Folder (Users Files)",
+       `A8CDFF1C-4878-43BE-B5FD-F8091C1C60D0`="Documents",
+       `031E4825-7B94-4DC3-B131-E946B44C8DD5`="Libraries",
+       `7D83EE9B-2244-4E70-B1F5-5393042AF1E4`="Local Downloads",
+       `D3162B92-9365-467A-956B-92703ACA08AF`="Documents",
+       `3ADD1653-EB32-4CB0-BBD7-DFA0ABB5ACCA`="Pictures")
+
+    -- Some items store the GUID in lower case.
+    LET _PIDLGUIDName(GUID) = get(item=_PIDLGUIDs, member=GUID) || GetClassName(GUID=GUID)
+
+    -- The Lnk helper only keeps the first value of each property set,
+    -- so look for System.ItemNameDisplay in all of them.
+    LET _PIDLDisplayName(Values) = SELECT Value
+      FROM foreach(row=Values, query={ SELECT * FROM foreach(row=_value) })
+      WHERE Description = "System.ItemNameDisplay"
+
+    LET _PIDLItemName(Item, Values) = if(condition=Item.GUID,
+        then=_PIDLGUIDName(GUID=upcase(string=Item.GUID)),
+        else=Item.LongName || Item.ShortName
+             || _PIDLDisplayName(Values=Values).Value[0] || "?")
+
+    -- The Lnk profile does not decode 0x23FEBBEE delegate items, URL
+    -- items (0xC001B000), search folders (0x1F with 0x23A3DFD5) or 0xC3
+    -- network shares (same layout as 0x41), so parse those first.
+    -- Type and Offset here are the item's own.
+    LET _PIDLNames(Data, Offset) = SELECT regex_replace(re='\\\\$', replace='',
+        source=_PIDLItemName(
+          Item=if(condition=Type IN (0, 31, 195),
+                  then=parse_binary(profile=PIDLProfile, accessor="data",
+                       filename=Data, offset=Offset,
+                       struct=if(condition=Type = 195, then="ShellBag0x40",
+                                 else="ExtraItem")).Description)
+               || ShellBag.Description,
+          Values=ShellBag.PropertyList.PropertyValue)) AS Name
+      FROM foreach(row=parse_binary(profile=PIDLProfile,
+                                    accessor="data",
+                                    filename=Data,
+                                    offset=Offset,
+                                    struct="PIDL").Items)
+      WHERE Name != "My Computer"
+
+    -- Like Windows.Forensics.Lnk, drop "My Computer" and the trailing "\"
+    -- of drive items. A UNC share (\\server\share) or URL item starts the
+    -- path, and URLs use "/" as separator.
+    LET _PIDLFixURL(Path) = if(condition=Path =~ '^https?://',
+        then=regex_replace(source=Path, re='\\\\', replace='/'), else=Path)
+
+    LET PIDLToPath(Data, Offset) = _PIDLFixURL(Path=regex_replace(
+       re='^.*?\\\\(\\\\\\\\|https?://)', replace='$1',
+       source=join(sep='\\', array=_PIDLNames(Data=Data, Offset=Offset).Name)))
+
+    -- OpenSavePidlMRU: each value is a PIDL.
+    LET CalculateMRUExPIDL(OSPath) = SELECT PIDLToPath(Data=Data, Offset=0) AS value
+    FROM MRUListExOrder(OSPath=OSPath)
+
+    -- LastVisitedPidlMRU(Legacy): a UTF-16 executable name followed by
+    -- a PIDL. len() counts UTF-8 bytes so re-encode to find the
+    -- UTF-16 size of the name.
+    LET _ExePIDL(Data, Name) = dict(Executable=Name,
+        Path=PIDLToPath(Data=Data,
+                        Offset=len(list=utf16_encode(string=Name)) + 2))
+
+    LET CalculateMRUExExePIDL(OSPath) = SELECT _ExePIDL(Data=Data,
+        Name=split(string=utf16(string=Data), sep='\x00')[0]) AS value
+    FROM MRUListExOrder(OSPath=OSPath)
+
   # Resolve the SID to a name based on the registry profile (i.e. does
   # not use lookupSID() which depends on running live on the system).
   - |
@@ -228,26 +360,6 @@ Rules:
   Root: HKEY_USERS
   Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\CIDSizeMRU'
   Filter: x=>IsDir
-  Preamble:
-  - |
-    LET MRUProfile <= '''
-    [["Header", 0, [
-       ["Array", 0, "Array", {
-          "count": 500,
-          "sentinel": "x=>NOT x",
-          "type": "int32"
-        }]
-    ]]]
-    '''
-
-    LET CalculateMRUEx(OSPath) = SELECT split(string=utf16(string=GetValue(OSPath=OSPath + str(str=_value))), sep='\x00')[0] AS value
-    FROM foreach(row=parse_binary(
-           profile=MRUProfile,
-           accessor="data",
-           filename=GetValue(OSPath=OSPath + "MRUListEx") || "",
-           struct="Header").Array)
-    WHERE _value > 0
-
   Details: |
     x=>dict(MRU=CalculateMRUEx(OSPath=x.OSPath).value)
 
@@ -339,28 +451,44 @@ Rules:
   Description: "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box"
   Category: User Activity
   Root: HKEY_USERS
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSavePidlMRU'
+  Comment: "One row per extension subkey (* holds all extensions). MRU is ordered most recent first; Mtime is when the most recent entry was saved."
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSavePidlMRU\*'
   Filter: x=>IsDir
   Details: |
-    x=>dict(MRU=CalculateMRUEx(OSPath=x.OSPath).value)
+    x=>dict(Extension=x.OSPath.Basename,
+            MRU=CalculateMRUExPIDL(OSPath=x.OSPath).value)
 
 - Author: Andrew Rathbun, Mike Cohen
   Description: "OpenSaveMRU: Tracks files that have been opened or saved within a Windows shell dialog box"
   Category: User Activity
   Root: HKEY_USERS
-  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSaveMRU'
+  Comment: "Windows XP and earlier. Subkeys hold one extension each (* holds all extensions); values in the OpenSaveMRU key itself are files without an extension."
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\OpenSaveMRU{,\*}'
   Filter: x=>IsDir
   Details: |
-    x=>dict(MRU=CalculateMRUEx(OSPath=x.OSPath).value)
+    x=>dict(Extension=if(condition=x.OSPath.Basename = "OpenSaveMRU",
+                         then="(no extension)", else=x.OSPath.Basename),
+            MRU=CalculateMRU(OSPath=x.OSPath).value)
 
 - Author: Andrew Rathbun, Mike Cohen
   Description: "LastVisitedPidlMRU: Tracks the specific executable used by an application to open the files documented in OpenSavePidlMRU"
   Category: User Activity
   Root: HKEY_USERS
+  Comment: "MRU lists the executable and the last folder it used, most recent first; Mtime is when the most recent entry was saved."
   Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU'
   Filter: x=>IsDir
   Details: |
-    x=>dict(MRU=CalculateMRUEx(OSPath=x.OSPath).value)
+    x=>dict(MRU=CalculateMRUExExePIDL(OSPath=x.OSPath).value)
+
+- Author: Philipp Leu
+  Description: "LastVisitedPidlMRULegacy: Tracks the executable and last folder used by applications with the legacy Open / Save As dialog"
+  Category: User Activity
+  Root: HKEY_USERS
+  Comment: "MRU lists the executable and the last folder it used, most recent first; Mtime is when the most recent entry was saved."
+  Glob: '*\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRULegacy'
+  Filter: x=>IsDir
+  Details: |
+    x=>dict(MRU=CalculateMRUExExePIDL(OSPath=x.OSPath).value)
 
 - Author: Andrew Rathbun, Mike Cohen
   Description: "RecentDocs: Files recently opened from Windows Explorer"

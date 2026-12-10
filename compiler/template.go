@@ -7,11 +7,35 @@ import (
 	"fmt"
 	"io/ioutil"
 	"os"
+	"regexp"
 	"strings"
 	"text/template"
 
 	"github.com/Masterminds/sprig"
 )
+
+const (
+	pad = "    "
+)
+
+func wrapBase64(s string, lineWidth int, indent_str string) string {
+	var b strings.Builder
+	// Pre-allocate exact memory needed (original length + number of newlines)
+	b.Grow(len(s) + (len(s) / lineWidth))
+
+	for i := 0; i < len(s); i += lineWidth {
+		if i > 0 {
+			b.WriteByte('\n')
+			b.WriteString(indent_str)
+		}
+		end := i + lineWidth
+		if end > len(s) {
+			end = len(s)
+		}
+		b.WriteString(s[i:end])
+	}
+	return b.String()
+}
 
 func calculateTemplate(template_str string, params interface{}) (string, error) {
 	var templ *template.Template
@@ -20,6 +44,7 @@ func calculateTemplate(template_str string, params interface{}) (string, error) 
 	funcMap := template.FuncMap{
 		"Indent":   indentTemplate,
 		"ReadFile": readFile,
+		"Sanitize": sanitize,
 
 		// Compress a template into base64
 		"Compress": func(name string, args interface{}) string {
@@ -43,7 +68,7 @@ func calculateTemplate(template_str string, params interface{}) (string, error) 
 			encoder := base64.NewEncoder(base64.StdEncoding, enc)
 			encoder.Write(bc.Bytes())
 			encoder.Close()
-			return string(enc.Bytes())
+			return wrapBase64(string(enc.Bytes()), 80, pad)
 		},
 	}
 
@@ -89,6 +114,14 @@ func indent(in string, indent int) string {
 		result = append(result, indent_str+l)
 	}
 	return strings.Join(result, "\n")
+}
+
+var (
+	artifactNameRegex = regexp.MustCompile("[^a-zA-Z0-9_. -]")
+)
+
+func sanitize(in string) string {
+	return artifactNameRegex.ReplaceAllLiteralString(in, "_")
 }
 
 func readFile(args ...interface{}) interface{} {

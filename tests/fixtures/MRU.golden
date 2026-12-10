@@ -54,7 +54,8 @@
         "XWFRT.vshost.exe",
         "PowerGREP4.exe",
         "RegexBuddy4.exe",
-        "ProjectConverter.exe"
+        "ProjectConverter.exe",
+        "MozBackup.exe"
       ]
     }
   },
@@ -65,18 +66,1215 @@
     "Mtime": "2014-12-08T13:43:37Z",
     "Details": {
       "MRU": [
-        "devenv.exe",
-        "ShellBagsExplorer.vshost.exe"
+        {
+          "Executable": "devenv.exe",
+          "Path": "C:\\ProjectWorkingFolder\\Registry"
+        },
+        {
+          "Executable": "ShellBagsExplorer.vshost.exe",
+          "Path": "D:\\Dropbox (Personal)\\usrclass examples\\Hives for lunch"
+        },
+        {
+          "Executable": "postbox.exe",
+          "Path": "S:\\!!Temp"
+        },
+        {
+          "Executable": "Kjs.AppLife.Update.MakeUpdate.UI.exe",
+          "Path": "C:\\ProjectWorkingFolder\\XWFManager\\XWFManager\\trunk\\XWFManager"
+        },
+        {
+          "Executable": "{2C2B5BDC-CC12-49CD-8887-C6536BDDCFF3}",
+          "Path": "C:\\ProjectWorkingFolder\\ShellBagsExplorer"
+        },
+        {
+          "Executable": "Skype.exe",
+          "Path": "D:\\Dropbox (Personal)"
+        },
+        {
+          "Executable": "EditPadPro7.exe",
+          "Path": "D:\\Dropbox (Personal)"
+        },
+        {
+          "Executable": "chrome.exe",
+          "Path": ""
+        },
+        {
+          "Executable": "vmware.exe",
+          "Path": "J:\\Windows 7 x64 Gigatribe"
+        },
+        {
+          "Executable": "ShellBagsExplorer.exe",
+          "Path": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data"
+        },
+        {
+          "Executable": "{E91E2A02-2A32-4640-9A06-8F92C0AAD835}",
+          "Path": "C:\\Users\\eric\\Desktop"
+        },
+        {
+          "Executable": "{041A58F1-5B94-426F-8F4F-0250AC969788}",
+          "Path": ""
+        },
+        {
+          "Executable": "Aid4Mail.exe",
+          "Path": ""
+        },
+        {
+          "Executable": "OpenWith.exe",
+          "Path": "C:\\Program Files (x86)\\Microsoft Office\\Office15"
+        },
+        {
+          "Executable": "SmartAssembly.exe",
+          "Path": "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\SBE"
+        },
+        {
+          "Executable": "Infragistics.VersionUtility.UI.exe",
+          "Path": "C:\\ProjectWorkingFolder\\GOON2"
+        },
+        {
+          "Executable": "kitty_portable.exe",
+          "Path": ""
+        },
+        {
+          "Executable": "xwforensics.exe",
+          "Path": "I:\\XWCases"
+        },
+        {
+          "Executable": "Highlighter.exe",
+          "Path": "Documents"
+        },
+        {
+          "Executable": "rr.exe",
+          "Path": "288\\1"
+        },
+        {
+          "Executable": "FTK Imager.exe",
+          "Path": ""
+        },
+        {
+          "Executable": "vlc.exe",
+          "Path": ""
+        },
+        {
+          "Executable": "Hasher.vshost.exe",
+          "Path": "U:\\Infragistics Icons\\SoftwareComputing\\Set 1\\ExternalHardDrive"
+        },
+        {
+          "Executable": "Hubstream.Intelligence.Agent.exe",
+          "Path": "D:\\Dropbox (Personal)\\hubstream"
+        },
+        {
+          "Executable": "ImgBurn.exe",
+          "Path": ""
+        }
+      ]
+    }
+  },
+  {
+    "Description": "LastVisitedPidlMRULegacy: Tracks the executable and last folder used by applications with the legacy Open / Save As dialog",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\LastVisitedPidlMRULegacy",
+    "Mtime": "2014-12-08T13:25:55Z",
+    "Details": {
+      "MRU": [
+        {
+          "Executable": "snagiteditor.exe",
+          "Path": "J:\\reciepts"
+        },
+        {
+          "Executable": "xwforensics.exe",
+          "Path": "D:\\XWImages"
+        },
+        {
+          "Executable": "ArsenalImageMounterMountTool.exe",
+          "Path": "D:\\XWImages\\SU-5632698\\14257-6 Images"
+        },
+        {
+          "Executable": "elex.exe",
+          "Path": "288\\2"
+        },
+        {
+          "Executable": "WinHex.exe",
+          "Path": "288\\2"
+        },
+        {
+          "Executable": "cpwsave.exe",
+          "Path": "J:\\ICS"
+        },
+        {
+          "Executable": "SkypeAlyzer.exe",
+          "Path": "C:\\Users\\eric\\AppData\\Roaming\\Skype\\ericpeterson87"
+        },
+        {
+          "Executable": "xwforensics64.exe",
+          "Path": "C:\\XWCases"
+        },
+        {
+          "Executable": "BCompare.exe",
+          "Path": "Shared Documents Folder (Users Files)\\Documents"
+        },
+        {
+          "Executable": "MozBackup.exe",
+          "Path": "D:\\Dropbox"
+        }
       ]
     }
   },
   {
     "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
     "Category": "User Activity",
-    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU",
-    "Mtime": "2014-11-25T15:31:07Z",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\*",
+    "Mtime": "2014-12-08T13:43:37Z",
     "Details": {
+      "Extension": "*",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\Registry\\Registry.sln",
+        "J:\\reciepts\\Hotel.png",
+        "D:\\Dropbox (Personal)\\usrclass examples\\Hives for lunch\\UsrClass unknown stuff lee history vault websites.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!Strange\\Donald\\NTUSER.DAT",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!Strange\\Donald\\UsrClass.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\DaveB_UsrClass.dat",
+        "aa\\UsrClass 1.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\DanP_1UsrClass.dat",
+        "D:\\Dropbox (Personal)\\usrclass examples\\Hives for lunch\\UsrClass CDburn UNC fat filesystem .dat",
+        "S:\\!!Temp\\ptviola50.zip",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\UsrClassJimW2.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\UsrClassWin10.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\10\\UsrClass (8).dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\UsrClass_2 beef0010.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\10\\UsrClass (9).dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\10\\UsrClass (3).dat",
+        "U:\\Infragistics Icons\\Office\\Locations\\Calendar\\_Master\\Calendar24.png",
+        "U:\\Infragistics Icons\\Office\\Locations\\Folder Base (Adorner in Front)\\Folder (Adorner in front) Information\\Folder (Adorner in front) Information24.png",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\UsrClass BEEF000E.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!Strange\\erzUsrClass (2 unk blocks).dat"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\001",
+    "Mtime": "2014-07-07T13:01:53Z",
+    "Details": {
+      "Extension": "001",
+      "MRU": [
+        "D:\\Hard disk 5, Partition 1.001",
+        "D:\\XWImages\\Seagate FreeAgent GoFlex.001"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\7z",
+    "Mtime": "2014-08-28T18:15:29Z",
+    "Details": {
+      "Extension": "7z",
+      "MRU": [
+        "com.sgiggle.Tango.7z",
+        "pics17.8.7z",
+        "pics 17.7 sr7.7z"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\ad1",
+    "Mtime": "2014-09-24T14:08:57Z",
+    "Details": {
+      "Extension": "ad1",
+      "MRU": [
+        "SANS508-USRCLASS-NTUSER.ad1"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\asc",
+    "Mtime": "2014-10-16T15:36:27Z",
+    "Details": {
+      "Extension": "asc",
+      "MRU": [
+        "gmgarner_at_gmgsystemsinc_dot_com.asc",
+        "D:\\Dropbox (Personal)\\GnuPG\\keys\\keyserver1.pgp.comGlobalDirectoryKey.asc",
+        "D:\\Dropbox (Personal)\\GnuPG\\keys\\Eric_Peterson_keypair.asc",
+        "D:\\Dropbox (Personal)\\GnuPG\\keys\\ericpeterson87@gmail.com (0x24E22AFC) rev.asc",
+        "C:\\temp\\LlallawgFyrddin.asc",
+        "DF04B457.asc"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\aup",
+    "Mtime": "2014-11-26T22:51:11Z",
+    "Details": {
+      "Extension": "aup",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\XWFManager\\XWFManager\\trunk\\XWFManager\\XWFManager.aup",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2\\GOON2.aup",
+        "C:\\ProjectWorkingFolder\\osTriage2\\trunk\\osTriage2\\osTriage2.aup",
+        "C:\\ProjectWorkingFolder\\Hasher\\trunk\\Hasher\\Hasher.aup",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\ShellBagsExplorer.aup",
+        "C:\\ProjectWorkingFolder\\eMule Parser\\eMuleParser.aup",
+        "C:\\ProjectWorkingFolder\\Installer\\Installer\\Installer.aup",
+        "C:\\ProjectWorkingFolder\\GOON\\trunk\\GOON\\GOON.aup",
+        "C:\\ProjectWorkingFolder\\XWFManager\\XWFManager\\trunk\\XWFRT\\XWFRT.aup",
+        "C:\\ProjectWorkingFolder\\TwitterParse\\TwitterParserGUI\\TwitterParserGUI.aup"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\bak4",
+    "Mtime": "2014-07-21T13:38:14Z",
+    "Details": {
+      "Extension": "bak4",
+      "MRU": [
+        "C:\\XWCases\\Rodriguez.xfc.bak4"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\bmp",
+    "Mtime": "2014-10-08T18:39:37Z",
+    "Details": {
+      "Extension": "bmp",
       "MRU": []
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\config",
+    "Mtime": "2014-08-19T12:48:35Z",
+    "Details": {
+      "Extension": "config",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2\\bin\\Release\\NLog.config"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\cs",
+    "Mtime": "2014-11-17T21:59:30Z",
+    "Details": {
+      "Extension": "cs",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2.ServiceInterface\\Administrative.cs",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2Manager\\ServiceModel\\AdministrativeService.cs",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2\\Forms\\MainForm.cs",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2\\Forms\\History.cs",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\GridData.cs",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\About.cs",
+        "D:\\Dropbox (Personal)\\emule\\ConsoleApplication8\\ConsoleApplication8\\PartMet.cs",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2Manager\\ServiceModel\\EmailService.cs"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\csproj",
+    "Mtime": "2014-11-26T14:07:05Z",
+    "Details": {
+      "Extension": "csproj",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\ErdelyDump2\\ErdelyDump2.csproj",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2Manager\\GOON2Manager.csproj",
+        "C:\\ProjectWorkingFolder\\osTriage2\\trunk\\osTriagePluginFreenet\\osTriagePluginFreenet.csproj"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\csv",
+    "Mtime": "2014-11-07T20:58:01Z",
+    "Details": {
+      "Extension": "csv",
+      "MRU": [
+        "D:\\temp\\hives\\Out\\weg UsrClass.dat.csv",
+        "C:\\Users\\eric\\Desktop\\Book1DanP.csv",
+        "Book1DanP.csv",
+        "D:\\temp\\hives\\tdun2UsrClass.dat.csv",
+        "D:\\temp\\hives\\helpdeskUsrClass.dat.csv",
+        "D:\\temp\\hives\\AdminUsrClass.dat.csv",
+        "asddsasadasdsda.csv",
+        "aaaaa.csv",
+        "asddsaasdsa.csv",
+        "C:\\Users\\eric\\Desktop\\aaaaaaa.csv",
+        "aaaaaaa.csv",
+        "dasdasdas.csv",
+        "asdadsasd.csv",
+        "asdasdsadasd.csv",
+        "C:\\Users\\eric\\Desktop\\aaaaaaaaaaa.csv",
+        "aaaaaaaaaaa.csv",
+        "asdsdsdfsd.csv",
+        "asddasasd.csv",
+        "C:\\eMTP\\OUTPUT\\parsed_known_met.csv",
+        "C:\\eMTP\\OUTPUT\\parsed_part_met_files.csv"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\dat",
+    "Mtime": "2014-12-03T03:23:07Z",
+    "Details": {
+      "Extension": "dat",
+      "MRU": [
+        "D:\\Dropbox (Personal)\\usrclass examples\\Hives for lunch\\UsrClass unknown stuff lee history vault websites.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!Strange\\Donald\\NTUSER.DAT",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!Strange\\Donald\\UsrClass.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\DaveB_UsrClass.dat",
+        "aa\\UsrClass 1.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\DanP_1UsrClass.dat",
+        "D:\\Dropbox (Personal)\\usrclass examples\\Hives for lunch\\UsrClass CDburn UNC fat filesystem .dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\UsrClassJimW2.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\UsrClassWin10.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\10\\UsrClass (8).dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\UsrClass_2 beef0010.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\10\\UsrClass (9).dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\10\\UsrClass (3).dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\UsrClass BEEF000E.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!Strange\\erzUsrClass (2 unk blocks).dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\weg 0x32 errors UsrClass 2.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!Strange\\StewardUsrClass.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\Reed Richards\\UsrClass.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\MPT\\Win7_3-samsung_galaxys4_android\\Users\\Win7SP1\\UsrClass.dat",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\test data\\!working\\win7\\copy0UsrClass.dat"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\db",
+    "Mtime": "2014-08-26T14:25:50Z",
+    "Details": {
+      "Extension": "db",
+      "MRU": [
+        "C:\\Users\\eric\\AppData\\Roaming\\Skype\\ericpeterson87\\main.db"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\dd",
+    "Mtime": "2014-10-16T16:14:53Z",
+    "Details": {
+      "Extension": "dd",
+      "MRU": [
+        "I:\\XWCases\\288A-SU-5632698\\14257-5_1, P3\\hiberfil.sys.dd"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\dll",
+    "Mtime": "2014-11-26T14:02:44Z",
+    "Details": {
+      "Extension": "dll",
+      "MRU": [
+        "C:\\Program Files\\nsoftware\\IPWorks SSL V9 .NET Edition\\lib\\nsoftware.IPWorksSSL.dll",
+        "C:\\Program Files\\nsoftware\\IPWorks ZIP V9 .NET Edition\\lib\\nsoftware.IPWorksZip.dll",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2\\bin\\Release\\ServiceStack.Interfaces.dll",
+        "C:\\ProjectWorkingFolder\\zzzemihash451\\EMIHash.dll",
+        "C:\\ProjectWorkingFolder\\VDialog.dll",
+        "C:\\ProjectWorkingFolder\\Be.Windows.Forms.HexBox.dll",
+        "C:\\Program Files (x86)\\Gurock Software\\SmartInspect Professional\\lib\\dotnet\\v2.x\\Gurock.SmartInspect.dll",
+        "C:\\Program Files (x86)\\AppLife Update\\PublicAssemblies\\Kjs.AppLife.Update.Controller.dll"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\dmp",
+    "Mtime": "2014-10-15T20:22:37Z",
+    "Details": {
+      "Extension": "dmp",
+      "MRU": [
+        "C:\\temp\\process.0xfffffa803eb23060.0x1c0b0000.dmp"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\docx",
+    "Mtime": "2014-10-16T15:29:59Z",
+    "Details": {
+      "Extension": "docx",
+      "MRU": [
+        "C:\\Users\\eric\\Desktop\\Payment info.docx",
+        "How to get osTriage.docx",
+        "C:\\Users\\eric\\Desktop\\osTriage webinar schedule.docx",
+        "FVTC Webinar Lesson Plan_TEMPLATE new 2014.docx",
+        "Appeal response - client draft Aug 21 - rev-2.docx",
+        "D:\\Dropbox (Personal)\\Appeal response.docx",
+        "Desktop\\IP Address.docx",
+        "IP Address.docx",
+        "C:\\ProjectWorkingFolder\\GOON\\trunk\\GOON\\GOONManual.docx",
+        "D:\\Dropbox (Personal)\\EricZimmermanCV.docx",
+        "D:\\Dropbox (Personal)\\KSA OTD posting.docx",
+        "J:\\KSA h.docx"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\e01",
+    "Mtime": "2014-11-25T19:48:31Z",
+    "Details": {
+      "Extension": "e01",
+      "MRU": [
+        "D:\\XWImages\\Samsung SSD 840 PRO Series.e01",
+        "D:\\XWImages\\SU-5632698\\14257-6 Images\\14257-6.E01",
+        "D:\\XWImages\\SU-5632698\\14257-4 Dell Latitude D620\\14257-4_1\\14257-4_1.E01",
+        "D:\\XWImages\\SU-5632698\\14257-3\\14257-3_Image\\14257-3.E01",
+        "D:\\XWImages\\SU-5632698\\14257-2 Images\\14257-2.E01",
+        "D:\\XWImages\\SU-5632698\\14257-1 Images\\14257-1.E01",
+        "D:\\XWImages\\SU-5632698\\14257-5\\9VM88GC5_ST3500418AS\\14257-5_1.E01",
+        "D:\\XWImages\\SU-5632698\\14257-4 Dell Latitude D620\\14257-4Ram\\14257-4_RAM.E01",
+        "D:\\XWImages\\SU-5632698\\14257-2 Images\\14257-2_RAM.E01",
+        "D:\\XWImages\\SU-5632698\\14257-1 Images\\14257-1_RAM.E01",
+        "D:\\XWImages\\SU-5632698\\14257-7\\14257-7.E01",
+        "I:\\14257-5\\9VM88GC5_ST3500418AS\\14257-5_1.E01",
+        "I:\\14257-4 Dell Latitude D620\\14257-4_1\\14257-4_1.E01",
+        "I:\\14257-3\\14257-3_Image\\14257-3.E01",
+        "I:\\14257-2 Images\\14257-2.E01",
+        "I:\\14257-1 Images\\14257-1.E01",
+        "I:\\Images\\13326-2_2.E01",
+        "I:\\Images\\13326-2_1.E01",
+        "I:\\Images\\13326-1_1.E01",
+        "D:\\Dropbox (Personal)\\XW training material\\Images\\NTFS Image.e01"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\elc",
+    "Mtime": "2014-10-16T21:02:56Z",
+    "Details": {
+      "Extension": "elc",
+      "MRU": [
+        "Documents\\login.elc"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\evtx",
+    "Mtime": "2014-10-16T21:00:21Z",
+    "Details": {
+      "Extension": "evtx",
+      "MRU": [
+        "288\\2\\Security.evtx",
+        "288\\5\\Security.evtx"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\exe",
+    "Mtime": "2014-11-14T18:58:09Z",
+    "Details": {
+      "Extension": "exe",
+      "MRU": [
+        "C:\\Program Files (x86)\\Microsoft Office\\Office15\\EXCEL.EXE",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\SBE\\bin\\SBECmd.exe",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\SBE\\bin\\x86\\Release\\SBECmd.exe",
+        "C:\\temp\\executable.740.exe",
+        "aaa\\aahCfgSvc.exe",
+        "C:\\ProjectWorkingFolder\\eMule Parser\\eMule Parser\\bin\\eMuleParser.exe",
+        "C:\\ProjectWorkingFolder\\eMule Parser\\eMule Parser\\bin\\Release\\eMuleParser.exe",
+        "C:\\ProjectWorkingFolder\\eMule Parser\\eMule Parser\\bin\\Release\\eMule Parser.exe",
+        "C:\\Program Files (x86)\\eMule\\emule.exe",
+        "winpmem_1.6.0.exe",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2\\bin\\GOON2.exe",
+        "C:\\xwf1\\mplayer.exe",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\bin\\ShellBagsExplorer.exe",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\bin\\x86\\Release\\ShellBagsExplorer.exe",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\bin\\x86\\Debug\\ShellBagsExplorer.exe",
+        "C:\\ProjectWorkingFolder\\ConsoleApplication6\\ConsoleApplication6\\bin\\ConsoleApplication6_SA.exe",
+        "C:\\ProjectWorkingFolder\\ConsoleApplication6\\ConsoleApplication6\\bin\\ConsoleApplication6.exe",
+        "C:\\ProjectWorkingFolder\\ConsoleApplication6\\ConsoleApplication6\\bin\\Debug\\ConsoleApplication6.exe",
+        "C:\\ProjectWorkingFolder\\XWFManager\\XWFManager\\trunk\\XWFRT\\bin\\Release\\XWFRT.exe",
+        "C:\\ProjectWorkingFolder\\XWFManager\\XWFManager\\trunk\\XWFManager\\bin\\Release\\XWFIM.exe"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\gif",
+    "Mtime": "2014-07-24T19:28:23Z",
+    "Details": {
+      "Extension": "gif",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\icons\\xml.gif"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\h",
+    "Mtime": "2014-09-12T20:02:53Z",
+    "Details": {
+      "Extension": "h",
+      "MRU": [
+        "D:\\Dropbox (Personal)\\emule\\eMule0.50a-Sources\\srchybrid\\opcodes.h",
+        "D:\\Dropbox (Personal)\\emule\\opcodes.h"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\htm",
+    "Mtime": "2014-10-10T20:40:55Z",
+    "Details": {
+      "Extension": "htm",
+      "MRU": [
+        "J:\\ICS\\Re  US Water ICS Intrusion - Provo River Water Association 288A-SU-5632698 - Outlook Web Access Light.htm",
+        "D:\\Dropbox (Personal)\\emule\\Decoding example\\Deciphering of  known.met  file.htm"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\html",
+    "Mtime": "2014-10-16T20:53:14Z",
+    "Details": {
+      "Extension": "html",
+      "MRU": [
+        "C:\\xwf\\Registry Report 1.html",
+        "C:\\xwf\\Registry Report 4.html",
+        "C:\\xwf\\Registry Report 5.html",
+        "C:\\xwf\\Registry Report 6.html",
+        "C:\\xwf\\Registry Report -3.html",
+        "C:\\xwf\\Registry Report -2.html",
+        "C:\\xwf\\Registry Report.html",
+        "C:\\XWCases\\New Case\\report.html",
+        "C:\\Users\\eric\\Desktop\\SearchHits.html",
+        "C:\\Users\\eric\\Desktop\\rod\\report.html",
+        "C:\\Users\\eric\\Desktop\\rod2\\report.html",
+        "rod\\report.html",
+        "C:\\Users\\eric\\Desktop\\rod3\\report.html",
+        "rod3\\report.html",
+        "rod2\\report.html",
+        "rod - Copy\\report.html",
+        "C:\\Users\\eric\\Desktop\\rod - Copy\\report.html",
+        "rod - Copy\\index.html",
+        "C:\\XWCases\\Rodriguez\\Registry Report.html",
+        "Desktop\\Report\\Report.html"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\ico",
+    "Mtime": "2014-11-20T21:54:38Z",
+    "Details": {
+      "Extension": "ico",
+      "MRU": [
+        "U:\\Infragistics Icons\\Legal\\Set 2\\SandTimer\\SandTimer.ico",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\BriefcaseSearch256.ico",
+        "C:\\ProjectWorkingFolder\\eMule Parser\\eMule Parser\\emule.ico",
+        "C:\\ProjectWorkingFolder\\Hasher\\trunk\\Hasher2\\ExternalHardDrive256.ico",
+        "ExternalHardDrive256.ico",
+        "emule (1).ico",
+        "emule.ico",
+        "Shared Documents Folder (Users Files)\\AppData\\Local\\Temp\\{0b3e9a26-155d-42c3-aac0-b7571833df38}\\.ba1\\res\\warn.ico",
+        "PcDesktopSearch256.ico",
+        "GangOfCriminals256.ico",
+        "Threading256.ico",
+        "ServerToClient256.ico",
+        "U:\\Infragistics Icons\\BusinessFinance\\Briefcase\\Adorners\\Search\\BriefcaseSearch.ico",
+        "C:\\ProjectWorkingFolder\\icons\\Text Document\\Text Document.ico",
+        "C:\\ProjectWorkingFolder\\icons\\!Infragistics\\Help\\Help.ico",
+        "U:\\Infragistics Icons\\BusinessFinance\\Briefcase\\Briefcase.ico"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\ids",
+    "Mtime": "2014-08-20T13:43:19Z",
+    "Details": {
+      "Extension": "ids",
+      "MRU": [
+        "usb.ids"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\jpeg",
+    "Mtime": "2014-10-08T18:39:37Z",
+    "Details": {
+      "Extension": "jpeg",
+      "MRU": []
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\jpg",
+    "Mtime": "2014-11-14T18:49:12Z",
+    "Details": {
+      "Extension": "jpg",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\icons\\csv.jpg",
+        "C:\\ProjectWorkingFolder\\icons\\tsv.jpg",
+        "download.jpg",
+        "image.jpg",
+        "10550081_10204811891041142_5574600266326644130_o.jpg",
+        "images.jpg",
+        "D:\\temp\\fbi_logo_twitter.jpg",
+        "TheCaptain2.jpg",
+        "C:\\Users\\eric\\Desktop\\rod\\report_files\\000744.avi.jpg",
+        "American-Flag.jpg"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\json",
+    "Mtime": "2014-11-17T20:19:16Z",
+    "Details": {
+      "Extension": "json",
+      "MRU": [
+        "Documents\\Hubstream\\Inbox\\0-635448408689030000.json",
+        "C:\\Users\\eric\\Documents\\Hubstream\\Inbox\\0-635448408689030000.json",
+        "test.json"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\licx",
+    "Mtime": "2014-11-05T13:42:07Z",
+    "Details": {
+      "Extension": "licx",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\osTriage2\\trunk\\osTriage2\\My Project\\licenses.licx",
+        "C:\\ProjectWorkingFolder\\ErdleyDump\\My Project\\licenses.licx"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\mbox",
+    "Mtime": "2014-05-21T19:01:53Z",
+    "Details": {
+      "Extension": "mbox",
+      "MRU": [
+        "D:\\temp\\mtd4949\\mtd4949@gmail.com.Gmail.Content.mbox"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\met",
+    "Mtime": "2014-09-12T19:51:43Z",
+    "Details": {
+      "Extension": "met",
+      "MRU": [
+        "Downloads\\eMule\\Temp\\005.part.met",
+        "Downloads\\eMule\\Temp\\008.part.met"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\mov",
+    "Mtime": "2014-09-15T21:35:59Z",
+    "Details": {
+      "Extension": "mov",
+      "MRU": [
+        "app.mov"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\mp4",
+    "Mtime": "2014-10-16T21:52:07Z",
+    "Details": {
+      "Extension": "mp4",
+      "MRU": [
+        "D:\\Dropbox (Personal)\\temp\\SSG Win8.1 Unit Demo.mp4"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\mpg",
+    "Mtime": "2014-06-27T14:32:41Z",
+    "Details": {
+      "Extension": "mpg",
+      "MRU": [
+        "AntiProp.mpg"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\opuscert",
+    "Mtime": "2014-05-20T18:23:39Z",
+    "Details": {
+      "Extension": "opuscert",
+      "MRU": [
+        "D:\\Dropbox\\!Software\\Dopus keys\\Directory Opus Program Certificate 5 user.opuscert",
+        "D:\\Dropbox\\!Software\\Dopus keys\\Directory Opus Program Certificate 10 user.opuscert"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\pcv",
+    "Mtime": "2014-05-20T15:25:34Z",
+    "Details": {
+      "Extension": "pcv",
+      "MRU": [
+        "D:\\Dropbox\\PostBox 3.0.9 (en-US) - 2014-05-20.pcv",
+        "D:\\Dropbox\\PostBox 3.0.8 (en-US) - 2013-09-03.pcv"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\pdf",
+    "Mtime": "2014-11-21T20:02:35Z",
+    "Details": {
+      "Extension": "pdf",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorerManual.pdf",
+        "D:\\Dropbox (Personal)\\osTriage2\\osTriageManual.pdf",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\ShellBagsExplorerManual.pdf",
+        "invoice_4-141025-5909.pdf",
+        "invoice_4-140825-6359.pdf",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2\\GOON2Manual.pdf",
+        "KnTTools_NI_END_USER_LICENSE_AGREEMENT.pdf",
+        "payment_info.pdf",
+        "J:\\ICS\\Request for logs.pdf",
+        "J:\\ICS\\network setup.pdf",
+        "J:\\ICS\\ActionPlan RCFL.pdf",
+        "J:\\ICS\\questions from conference call.pdf",
+        "J:\\ICS\\US Water ICS intrusion.pdf",
+        "J:\\ICS\\Dupe drive needed.pdf",
+        "J:\\ICS\\ICS-Cert mailing address.pdf",
+        "J:\\ICS\\Image handoff contacts.pdf",
+        "C:\\ProjectWorkingFolder\\GOON\\trunk\\GOON\\GOONManual.pdf",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\[MS-PROPSTORE].pdf",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\Windows Shell Item format (1).pdf",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\Windows Shell Item format.pdf"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\pfx",
+    "Mtime": "2014-09-17T21:20:50Z",
+    "Details": {
+      "Extension": "pfx",
+      "MRU": [
+        "D:\\Dropbox (Personal)\\hubstream\\Eric Zimmerman.pfx"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\pgp",
+    "Mtime": "2014-10-16T20:12:03Z",
+    "Details": {
+      "Extension": "pgp",
+      "MRU": [
+        "EDA2020F-D026-4C8E-902B-AA83A7E39B1E.zip.pgp"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\png",
+    "Mtime": "2014-12-08T13:25:55Z",
+    "Details": {
+      "Extension": "png",
+      "MRU": [
+        "J:\\reciepts\\Hotel.png",
+        "U:\\Infragistics Icons\\Office\\Locations\\Calendar\\_Master\\Calendar24.png",
+        "U:\\Infragistics Icons\\Office\\Locations\\Folder Base (Adorner in Front)\\Folder (Adorner in front) Information\\Folder (Adorner in front) Information24.png",
+        "U:\\Infragistics Icons\\SoftwareComputing\\Set 1\\Alerts\\Adorners\\Error\\AlertsError24.png",
+        "U:\\Infragistics Icons\\SoftwareComputing\\Set 1\\Alerts\\Alerts24.png",
+        "ts2.png",
+        "ts1.png",
+        "FTP directories.png",
+        "l_blue.png",
+        "f_blue.png",
+        "C:\\ProjectWorkingFolder\\icons\\Hard Disk\\Hard Disk_24x24.png",
+        "_icon-ftp.png",
+        "U:\\Infragistics Icons\\SoftwareComputing\\Set 2\\ServerToClient\\ServerToClient32.png",
+        "SBETimeZone.png",
+        "U:\\Infragistics Icons\\Office\\Locations\\Calendar\\Calendar Search\\Calendar Search32.png",
+        "xways vic\\8 results part 2.png",
+        "xways vic\\8 results part 1.png",
+        "xways vic\\7 select which hash sets to match against.png",
+        "xways vic\\6 RVS against files, including hashing and matching against data sets.png",
+        "xways vic\\5 completed import.png"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\ppt",
+    "Mtime": "2014-11-24T13:34:35Z",
+    "Details": {
+      "Extension": "ppt",
+      "MRU": [
+        "INTRO TO COMPUTER FORENSICS.ppt"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\pptx",
+    "Mtime": "2014-09-17T21:07:34Z",
+    "Details": {
+      "Extension": "pptx",
+      "MRU": [
+        "Lockdown Plist.pptx"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\reg",
+    "Mtime": "2014-08-26T18:05:28Z",
+    "Details": {
+      "Extension": "reg",
+      "MRU": [
+        "AresGalaxyNETWORK.DHTID.reg"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\rtf",
+    "Mtime": "2014-09-17T21:43:48Z",
+    "Details": {
+      "Extension": "rtf",
+      "MRU": [
+        "Documents\\ChatLog MIHTCIA May 21st_ 2014 2014_05_21 07_56.rtf",
+        "Documents\\ChatLog MIHTCIA May 21st_ 2014 2014_05_21 07_58.rtf"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\saproj",
+    "Mtime": "2014-11-07T19:32:51Z",
+    "Details": {
+      "Extension": "saproj",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\SBE\\SBECmd.saproj",
+        "C:\\ProjectWorkingFolder\\GigaRoundUpImport\\GigaRoundUpImport\\GigaRoundUpImport.saproj",
+        "C:\\ProjectWorkingFolder\\eMule Parser\\eMuleParser.saproj",
+        "C:\\ProjectWorkingFolder\\Installer\\Installer\\Installer.saproj",
+        "C:\\ProjectWorkingFolder\\GOONReplay\\GOONReplay.saproj",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer.saproj",
+        "C:\\ProjectWorkingFolder\\Hasher\\trunk\\Hasher\\Hasher.saproj",
+        "C:\\ProjectWorkingFolder\\ConsoleApplication6\\ConsoleApplication6\\ConsoleApplication6.saproj",
+        "C:\\ProjectWorkingFolder\\XWFManager\\XWFManager\\trunk\\XWFRT\\XWFRT.saproj",
+        "C:\\ProjectWorkingFolder\\GigaURLMonitor\\GigaURLMonitor.saproj",
+        "C:\\ProjectWorkingFolder\\XWFManager\\XWFManager\\trunk\\XWFManager\\XWFManager.saproj",
+        "C:\\ProjectWorkingFolder\\osTriage2\\trunk\\osTriage2.saproj",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2\\GOON2.saproj",
+        "C:\\ProjectWorkingFolder\\TwitterParse\\TwitterParserGUI\\TwitterParserGUI.saproj"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\sfsdb",
+    "Mtime": "2014-08-28T20:06:59Z",
+    "Details": {
+      "Extension": "sfsdb",
+      "MRU": [
+        "Documents\\ads.sfsdb"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\sln",
+    "Mtime": "2014-12-08T13:43:37Z",
+    "Details": {
+      "Extension": "sln",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\Registry\\Registry.sln",
+        "C:\\ProjectWorkingFolder\\XWFManager\\XWFManager\\trunk\\XWFManager.sln",
+        "C:\\ProjectWorkingFolder\\GigaRoundUpImport\\GigaRoundUpImport.sln",
+        "C:\\ProjectWorkingFolder\\GOONService\\GOONService.sln",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2.sln",
+        "Desktop\\e\\EMIHash.sln",
+        "C:\\ProjectWorkingFolder\\Hasher\\trunk\\Hasher.sln",
+        "C:\\ProjectWorkingFolder\\Installer\\Installer.sln",
+        "D:\\Dropbox (Personal)\\emule\\ConsoleApplication8\\ConsoleApplication8.sln",
+        "C:\\ProjectWorkingFolder\\GOONReplay\\GOONReplay.sln",
+        "C:\\ProjectWorkingFolder\\osTriage2\\trunk\\osTriage2.sln",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer.sln",
+        "C:\\ProjectWorkingFolder\\GigaURLMonitor\\GigaURLMonitor.sln",
+        "C:\\ProjectWorkingFolder\\TwitterParse\\TwitterParse.sln"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\tsv",
+    "Mtime": "2014-11-18T19:50:50Z",
+    "Details": {
+      "Extension": "tsv",
+      "MRU": [
+        "combined.tsv",
+        "sadasddasasasdasdads.tsv",
+        "sasdasdad.tsv",
+        "test.tsv"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\txt",
+    "Mtime": "2014-11-26T16:06:49Z",
+    "Details": {
+      "Extension": "txt",
+      "MRU": [
+        "D:\\Dropbox (Personal)\\SANS proposal.txt",
+        "HashesOfInterest 2014112512472522.txt",
+        "Documents\\Beef000e block.txt",
+        "malware.txt",
+        "J:\\bad.txt",
+        "C:\\xwf\\Reg Report Networks.txt",
+        "C:\\xwf\\Reg Report System.txt",
+        "Documents\\me.txt",
+        "288\\1\\SOFTWARE.txt",
+        "288\\1\\Security.txt",
+        "288\\1\\SAM.txt",
+        "D:\\volatility_2.4.win.standalone\\ns3.txt",
+        "D:\\volatility_2.4.win.standalone\\ns2.txt",
+        "D:\\volatility_2.4.win.standalone\\image1netscan.txt",
+        "J:\\ips.txt",
+        "D:\\volatility_2.4.win.standalone\\netscan6.txt",
+        "D:\\volatility_2.4.win.standalone\\netscan.txt",
+        "Documents\\rr.txt",
+        "HashesOfInterestRoundUp20140915.txt",
+        "HashesOfInterestInfohash20140915.txt"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\vb",
+    "Mtime": "2014-11-17T21:48:27Z",
+    "Details": {
+      "Extension": "vb",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\GigatribeChatParser\\GigatribeChatParser\\frmMain.vb",
+        "C:\\ProjectWorkingFolder\\GOONService\\GOONService\\action.asmx.vb",
+        "C:\\ProjectWorkingFolder\\osTriage2\\trunk\\osTriage2\\frmMain.vb",
+        "C:\\ProjectWorkingFolder\\Hasher\\trunk\\Hasher2\\frmMain.vb",
+        "C:\\ProjectWorkingFolder\\ErdleyDump\\Module1.vb"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\vbproj",
+    "Mtime": "2014-11-04T15:37:04Z",
+    "Details": {
+      "Extension": "vbproj",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\ErdleyDump\\ErdleyDump.vbproj"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\vmdk",
+    "Mtime": "2014-11-25T15:33:12Z",
+    "Details": {
+      "Extension": "vmdk",
+      "MRU": [
+        "J:\\Windows 7 x64 Gigatribe\\Windows 7 x64 Gigatribe.vmdk",
+        "J:\\Windows 7 x64 Gigatribe\\Windows 7 x64 Gigatribe-000001.vmdk"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\vmx",
+    "Mtime": "2014-11-25T15:30:13Z",
+    "Details": {
+      "Extension": "vmx",
+      "MRU": [
+        "J:\\Windows 7 x64 Gigatribe\\Windows 7 x64 Gigatribe.vmx",
+        "D:\\VirtualMachines\\SIFT Workstation 3\\SIFT Workstation 3.0.vmx",
+        "D:\\VirtualMachines\\Windows 7 x64\\Windows 7 x64.vmx"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\wmf",
+    "Mtime": "2014-10-08T18:39:37Z",
+    "Details": {
+      "Extension": "wmf",
+      "MRU": []
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\xfc",
+    "Mtime": "2014-11-25T19:48:08Z",
+    "Details": {
+      "Extension": "xfc",
+      "MRU": [
+        "I:\\XWCases\\New Case.xfc",
+        "D:\\XWCasesOld\\Rodriguez.xfc",
+        "F:\\XWCasesOld\\SU-2719767_2.xfc",
+        "I:\\XWCases\\288A-SU-5632698.xfc",
+        "E:\\XWCases\\288A-SU-5632698.xfc",
+        "C:\\XWCases\\454545.xfc",
+        "C:\\XWCases\\New Case.xfc",
+        "C:\\XWCases\\SU-2719767_2.xfc",
+        "C:\\XWCases\\Rodriguez.xfc",
+        "C:\\XWCases\\New Case1.xfc",
+        "C:\\XWCases\\SU-2719767.xfc",
+        "C:\\XWCases\\wednesday demo.xfc"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\xlsx",
+    "Mtime": "2014-11-18T22:05:14Z",
+    "Details": {
+      "Extension": "xlsx",
+      "MRU": [
+        "Dedupe data.xlsx",
+        "C:\\Users\\eric\\Desktop\\Dedupe data.xlsx",
+        "dsadadsads.xlsx",
+        "SBEWithFirstVisitAndLastExplored.xlsx",
+        "C:\\Users\\eric\\Desktop\\SBETestData.xlsx",
+        "Sans408 index.xlsx",
+        "20140923112000_SBE_messages.xlsx",
+        "2002\\eMTP output.xlsx",
+        "C:\\Users\\eric\\Desktop\\compare.xlsx",
+        "C:\\Users\\eric\\Desktop\\RodAccts.xlsx",
+        "asdasd.xlsx",
+        "test.xlsx",
+        "BD.xlsx",
+        "I:\\ArchitectureMillworkDesign\\Unique IPs geolocated.xlsx",
+        "D:\\temp\\yuscologistics\\Work product\\batch-lookup.xlsx",
+        "D:\\temp\\yuscologistics\\Work product\\Book1.xlsx",
+        "C:\\Users\\eric\\Desktop\\batch-lookup.xlsx",
+        "D:\\temp\\chase.ingersol\\Work product\\Email Contact.xlsx",
+        "D:\\temp\\chase.ingersol\\Work product\\batch-lookup.xlsx",
+        "D:\\temp\\mtd4949\\Work product\\Email Contact.xlsx"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\xml",
+    "Mtime": "2014-09-12T13:17:12Z",
+    "Details": {
+      "Extension": "xml",
+      "MRU": [
+        "C:\\ProjectWorkingFolder\\osTriage2\\trunk\\osTriage2\\bin\\Debug\\Plugins\\__tmp\\5c5b9f88-ac6e-431b-9c51-a636f91cdcbd-u.xml",
+        "C:\\ProjectWorkingFolder\\GOON2\\GOON2\\bin\\Debug\\Data\\zimjob1.xml"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\xspf",
+    "Mtime": "2014-09-19T14:37:03Z",
+    "Details": {
+      "Extension": "xspf",
+      "MRU": [
+        "LedZep.xspf",
+        "aaaaaaaaaa.xspf"
+      ]
+    }
+  },
+  {
+    "Description": "OpenSavePidlMRU: Tracks files that have been opened or saved within a Windows shell dialog box",
+    "Category": "User Activity",
+    "OSPath": "HKEY_USERS\\user1\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ComDlg32\\OpenSavePidlMRU\\zip",
+    "Mtime": "2014-11-29T18:07:40Z",
+    "Details": {
+      "Extension": "zip",
+      "MRU": [
+        "S:\\!!Temp\\ptviola50.zip",
+        "2002.zip",
+        "C:\\ProjectWorkingFolder\\ShellBagsExplorer\\ShellBagsExplorer\\bin\\x86\\Debug.zip",
+        "Twitter Text Files.zip"
+      ]
     }
   },
   {

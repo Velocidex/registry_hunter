@@ -7,6 +7,8 @@ description: |
 
 imports:
 - Windows.Registry.Hunter
+# Imports are not transitive so we need the shell item profile here too.
+- Windows.Forensics.Lnk
 
 required_permissions:
 - FILESYSTEM_WRITE
@@ -14,7 +16,7 @@ required_permissions:
 sources:
 {{- range .Rules }}
 {{- if .Query }}
-- name: {{ .Description }}
+- name: {{ .Description | Sanitize }}
   query: |
 {{ Indent .Query 4 }}
 {{- end -}}
